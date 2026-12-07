@@ -10,3 +10,14 @@
   <meta property="twitter:image" content="{{ . }}" />
 {{- end -}}
 <!-- <meta property="og:image" content="/images/truck/mammothon_desert.jpeg" /> -->
+
+{{/* hreflang: tells search engines which pages are translations of each other.
+     Hugo pairs them by identical file path in content/de and content/en. */}}
+{{- if .IsTranslated }}
+  {{- range .AllTranslations }}
+  <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" />
+    {{- if eq .Language.Lang "en" }}
+  <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}" />
+    {{- end }}
+  {{- end }}
+{{- end }}
