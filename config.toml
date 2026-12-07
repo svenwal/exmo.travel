@@ -18,6 +18,7 @@ enableRobotsTXT = true
     weight = 1
     contentDir = "content/de"
     languageName = "🇩🇪"
+    languageDirection = "ltr"
     languageCode = "de-DE"
     [languages.de.params.ananke.social.rss]
       profilelink = "/post/index.xml"
@@ -26,6 +27,7 @@ enableRobotsTXT = true
     weight = 2
     contentDir = "content/en"
     languageName = "🇬🇧"
+    languageDirection = "ltr"
     languageCode = "en-us"
     # languageDirection = 'rtl' for Right-To-Left languages
     [languages.en.params.ananke.social.rss]
