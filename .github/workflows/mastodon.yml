@@ -1,0 +1,29 @@
+name: Share new blog post on Mastodon
+
+on:
+  schedule:
+    - cron: "0 10 * * *" # daily, 10:00 UTC (11:00/12:00 in Germany)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only print the planned post"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  share:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Share the oldest unshared post
+        env:
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 scripts/mastodon_post.py --dry-run
+          else
+            python3 scripts/mastodon_post.py
+          fi
