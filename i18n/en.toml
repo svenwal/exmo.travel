@@ -1,2 +1,11 @@
 [morePosts]
 other = "More posts"
+
+[previousPost]
+other = "Previous post"
+
+[nextPost]
+other = "Next post"
+
+[postNavigation]
+other = "Post navigation"

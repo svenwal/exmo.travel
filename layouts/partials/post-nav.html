@@ -1,0 +1,25 @@
+{{/* Previous (older) post on the left, next (newer) post on the right */}}
+{{- $posts := .CurrentSection.RegularPages.ByDate }}
+{{- $current := . }}
+{{- $older := false }}
+{{- $newer := false }}
+{{- range $i, $p := $posts }}
+  {{- if eq $p.RelPermalink $current.RelPermalink }}
+    {{- if gt $i 0 }}{{ $older = index $posts (sub $i 1) }}{{ end }}
+    {{- if lt (add $i 1) (len $posts) }}{{ $newer = index $posts (add $i 1) }}{{ end }}
+  {{- end }}
+{{- end }}
+<nav class="post-nav mt4 sans-serif" aria-label="{{ i18n "postNavigation" }}">
+  {{- with $older }}
+  <a class="post-nav-prev" href="{{ .RelPermalink }}" rel="prev">
+    <span class="post-nav-label">&larr; {{ i18n "previousPost" }}</span>
+    <span class="post-nav-title">{{ .Title }}</span>
+  </a>
+  {{- end }}
+  {{- with $newer }}
+  <a class="post-nav-next" href="{{ .RelPermalink }}" rel="next">
+    <span class="post-nav-label">{{ i18n "nextPost" }} &rarr;</span>
+    <span class="post-nav-title">{{ .Title }}</span>
+  </a>
+  {{- end }}
+</nav>
