@@ -3,6 +3,7 @@ date: 2026-11-22T2:58:08-04:00
 description: "Across the sluggish border into Turkey, a parking spot at a motorhome builder, a Christmas market that isn't one and cheesecake at Galata Tower in Istanbul"
 featured_image: "/images/blog/2026-11-istanbul/istanbul-lichterketten.jpeg"
 tags: ["truck", "travel", "turkey", "istanbul", "galata-tower", "border", "season-2"]
+countries: ["tr"]
 title: "Istanbul 🇹🇷 - Border Waiting and Cheesecake at Galata Tower"
 summary: |
     We leave the EU, wait three hours in front of passport control and end up at a Christmas market in Istanbul that isn't one. Good thing there's cheesecake...

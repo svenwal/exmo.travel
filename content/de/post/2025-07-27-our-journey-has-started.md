@@ -2,7 +2,8 @@
 date: 2025-07-27T2:58:08-04:00
 description: "Unsere Reise hat begonnen - wir sind unterwegs"
 featured_image: "/images/blog/2025-07-27/Blick-aus-der-Kabine.jpeg"
-tags: ["truck", "travel", "germany", "austria"]
+tags: ["truck", "travel", "germany", "austria", "season-1"]
+countries: ["de", "at"]
 title: "Unsere Reise hat begonnen!"
 summary: |
    Seit nun rund zwei Wochen haben wir es getan - wir reisen nun Vollzeit und leben dort, wo wir gerade sein möchten.

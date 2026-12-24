@@ -3,6 +3,7 @@ date: 2026-10-24T2:58:08-04:00
 description: "Back to civilisation: tight hairpin bends, a village a little too narrow for the Mammothon, an olive grove near Corinth full of cats and a boat trip through the Corinth Canal"
 featured_image: "/images/blog/2026-10-korinth-kanal/kanal-bruecke.jpeg"
 tags: ["truck", "travel", "greece", "peloponnese", "corinth", "corinth-canal", "season-2"]
+countries: ["gr"]
 title: "Peloponnese 🇬🇷 - Cats and the Corinth Canal"
 summary: |
     After a few nights of solitude in the mountains, it's back to civilisation: a few more hairpin bends, a village with streets a little too narrow, then wide roads all the way to Corinth. We park in an olive grove with very pushy neighbours and take a boat through the Corinth Canal...

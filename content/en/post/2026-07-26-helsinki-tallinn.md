@@ -3,6 +3,7 @@ date: 2026-07-26T2:58:08-04:00
 description: "A rainy day in Helsinki, a ferry across the Baltic Sea and a surprisingly empty old town in Tallinn"
 featured_image: "/images/blog/2026-07-helsinki-tallinn/tallinn-virutor.jpeg"
 tags: ["truck", "travel", "finland", "helsinki", "estonia", "tallinn", "season-2"]
+countries: ["fi", "ee"]
 title: "Helsinki 🇫🇮 and Tallinn 🇪🇪 - across the Baltic Sea"
 summary: |
     After weeks of remote pitches we end up on a city campsite, put up the umbrella and roll onto the ferry to the next country. There an old town awaits that is surprisingly empty - and Lou learns that a carrier bag has its good sides too...

@@ -2,7 +2,8 @@
 date: 2025-11-20T2:58:08-04:00
 description: "A coolant trail on the track, the bazaar in Zagora, down into the crater - and a shared dinner in the desert"
 featured_image: "/images/blog/2025-11-marokko-zagora/ktaoua-02.jpeg"
-tags: ["truck", "travel", "morocco", "zagora", "offroad", "crater"]
+tags: ["truck", "travel", "morocco", "zagora", "offroad", "crater", "season-1"]
+countries: ["ma"]
 title: "Zagora and the Crater 🇲🇦 - Briefly Back to Civilisation"
 summary: |
     We set off to refill our water and within a few kilometres find ourselves doing a spontaneous repair in the middle of nowhere. After that it is up over the crater rim and down inside - and in the evening everyone pushes their tables together...

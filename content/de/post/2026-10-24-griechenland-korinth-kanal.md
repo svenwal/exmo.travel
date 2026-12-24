@@ -3,6 +3,7 @@ date: 2026-10-24T2:58:08-04:00
 description: "Zurück in die Zivilisation: enge Serpentinen, ein Dorf, das für das Mammothon etwas zu schmal ist, ein Olivenhain bei Korinth voller Katzen und eine Bootsfahrt durch den Kanal von Korinth"
 featured_image: "/images/blog/2026-10-korinth-kanal/kanal-bruecke.jpeg"
 tags: ["truck", "travel", "griechenland", "peloponnes", "korinth", "kanal-von-korinth", "season-2"]
+countries: ["gr"]
 title: "Peloponnes 🇬🇷 - Katzen und der Kanal von Korinth"
 summary: |
     Nach ein paar Nächten Einsamkeit im Gebirge geht es zurück in die Zivilisation: noch ein paar Serpentinen, ein Dorf mit etwas zu engen Gassen, dann breite Straßen bis Korinth. Wir stehen in einem Olivenhain mit sehr aufdringlichen Nachbarn und fahren mit dem Boot durch den Kanal von Korinth...

@@ -2,7 +2,8 @@
 date: 2026-07-23T2:58:08-04:00
 description: "Three stopovers on the long way from Lapland back towards Austria - with reindeer outside the door and a Finnish invention that has to come along"
 featured_image: "/images/blog/2026-07-finnland-richtung-sueden/kylmaluoma-steg.jpeg"
-tags: ["truck", "travel", "finland", "suomussalmi", "kuopio", "reindeer"]
+tags: ["truck", "travel", "finland", "suomussalmi", "kuopio", "reindeer", "season-2"]
+countries: ["fi"]
 title: "Finland 🇫🇮 - heading south from now on"
 summary: |
     For weeks the needle has pointed north, now it turns around: we have a workshop appointment in Schladming and a few thousand kilometres to cover before it. Three stopovers lie in between - with reindeer right outside the door, salad on the pizza and a Finnish invention Sven falls in love with on the spot...

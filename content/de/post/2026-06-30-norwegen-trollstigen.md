@@ -2,7 +2,8 @@
 date: 2026-06-30T2:58:08-04:00
 description: "Ein See, der sich in zehn Jahren nicht verändert hat, hinauf aufs Strynfjellet - und endlich der Trollstigen"
 featured_image: "/images/blog/2026-06-norwegen-trollstigen/trollstigen-02.jpeg"
-tags: ["truck", "travel", "norwegen", "trollstigen", "geiranger", "pass"]
+tags: ["truck", "travel", "norwegen", "trollstigen", "geiranger", "pass", "season-2"]
+countries: ["no"]
 title: "Strynfjellet und Trollstigen 🇳🇴 - zwei Highlights an einem Tag"
 summary: |
     Wir füllen die Vorräte direkt beim Bauern auf, stehen an einem See, der nach zehn Jahren noch genauso schön ist - und fahren dann den Ort an, den wir auf allen bisherigen Norwegen-Reisen ausgelassen hatten...

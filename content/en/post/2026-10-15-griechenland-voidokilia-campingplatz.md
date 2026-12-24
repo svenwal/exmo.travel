@@ -3,6 +3,7 @@ date: 2026-10-15T2:58:08-04:00
 description: "A wild coast near Pyrgos Dirou, the mushroom-shaped bay of Voidokilia, a beach with a closed bar and new neighbours, and two days on a campsite with a deep clean and visiting cats"
 featured_image: "/images/blog/2026-10-messenien-voidokilia/strand-mammothon-sonnenuntergang.jpeg"
 tags: ["truck", "travel", "greece", "peloponnese", "pyrgos-dirou", "voidokilia", "navarino", "camping", "season-2"]
+countries: ["gr"]
 title: "Peloponnese 🇬🇷 - Voidokilia and a Day Full of Cleaning Rags"
 summary: |
     From the southernmost point we slowly head north again: we park right by the sea, Saskia climbs up to Navarino Castle and hikes to the Ox Belly Bay, and in the evening we share a beach with unusual neighbours. Then come two nights on a campsite, a deep clean for the Mammothon and a visit from very curious cats...

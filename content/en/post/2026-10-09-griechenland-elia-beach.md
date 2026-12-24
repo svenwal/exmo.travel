@@ -3,6 +3,7 @@ date: 2026-10-09T2:58:08-04:00
 description: "A noise from the belt, a second alternator with a broken bracket, a work week at Elia Beach with a snake, horses and a breakfast van, and a parcel that arrives two days early"
 featured_image: "/images/blog/2026-10-elia-beach/elia-reiter-sonnenuntergang.jpeg"
 tags: ["truck", "travel", "greece", "peloponnese", "elia-beach", "kastro", "alternator", "workation", "season-2"]
+countries: ["gr"]
 title: "Elia Beach 🇬🇷 - Office by the Sea and a Broken Alternator"
 summary: |
     On the drive from the ferry the belt starts making odd noises, and the diagnosis is not what we hoped for: the bracket of the second alternator has broken. While the spare parts travel from Germany, we move our office to Elia Beach, first convince a snake that a tyre tread is no good hiding place, and have a breakfast van dropping by every morning...

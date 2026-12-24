@@ -2,7 +2,8 @@
 date: 2025-10-28T2:58:08-04:00
 description: "A narrowing valley, an almost empty car park at the Monastery de la Murta - and a hike that ends differently than planned"
 featured_image: "/images/blog/2025-10-valencia-murta/kloster-de-la-murta-03.jpeg"
-tags: ["truck", "travel", "spain", "valencia", "hiking"]
+tags: ["truck", "travel", "spain", "valencia", "hiking", "season-1"]
+countries: ["es"]
 title: "Monastery de la Murta 🇪🇸 - Right at the End of the Valley"
 summary: |
     We want a bit more solitude again, so we drive up a valley that gets narrower with every kilometre. At the end Mammothon stands almost alone - and Saskia's circular route turns out to be considerably more sporting than expected...

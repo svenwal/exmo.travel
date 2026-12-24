@@ -2,7 +2,8 @@
 date: 2026-07-23T2:58:08-04:00
 description: "Drei Zwischenstopps auf dem langen Weg von Lappland zurück Richtung Österreich - mit Rentieren vor der Tür und einer finnischen Erfindung, die mit muss"
 featured_image: "/images/blog/2026-07-finnland-richtung-sueden/kylmaluoma-steg.jpeg"
-tags: ["truck", "travel", "finnland", "suomussalmi", "kuopio", "rentiere"]
+tags: ["truck", "travel", "finnland", "suomussalmi", "kuopio", "rentiere", "season-2"]
+countries: ["fi"]
 title: "Finnland 🇫🇮 - ab jetzt Richtung Süden"
 summary: |
     Wochenlang hat die Nadel nach Norden gezeigt, jetzt dreht sie sich um: Wir haben einen Werkstatttermin in Schladming und dafür ein paar tausend Kilometer vor uns. Drei Zwischenstopps liegen dazwischen - mit Rentieren direkt vor der Tür, Salat auf der Pizza und einer finnischen Erfindung, in die sich Sven auf der Stelle verliebt...

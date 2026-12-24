@@ -3,6 +3,7 @@ date: 2026-11-20T2:58:08-04:00
 description: "A week on a farm near Thessaloniki with olive trees, goats and a lot of food, a city walk from the White Tower up to the hill and a flight that nearly falls through without an Uber"
 featured_image: "/images/blog/2026-11-thessaloniki/bauernhof-olivenhain.jpeg"
 tags: ["truck", "travel", "greece", "thessaloniki", "farm", "season-2"]
+countries: ["gr"]
 title: "Thessaloniki 🇬🇷 - Olive Trees, Goats and a City on Foot"
 summary: |
     We park Mammothon among the olive trees, get fed to bursting by a farming family several times over and walk right across Thessaloniki. Only the trip to the airport becomes a problem, because no Uber driver wants to come out to the farm...

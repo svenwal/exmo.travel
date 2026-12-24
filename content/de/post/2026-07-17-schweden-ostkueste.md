@@ -2,7 +2,8 @@
 date: 2026-07-17T2:58:08-04:00
 description: "In Umeå fällt die Entscheidung für die große Runde um den Bottnischen Meerbusen - und die schwedische Ostküste zeigt sich von ihrer ruhigsten Seite"
 featured_image: "/images/blog/2026-07-schweden-ostkueste/bjuroeklubb-04.jpeg"
-tags: ["truck", "travel", "schweden", "umea", "bjuroeklubb", "wandern"]
+tags: ["truck", "travel", "schweden", "umea", "bjuroeklubb", "wandern", "season-2"]
+countries: ["se"]
 title: "Schweden 🇸🇪 - die Entscheidung fällt in Umeå"
 summary: |
     Direkt durch Schweden zurück oder die große Runde über Finnland? In Umeå fällt die Entscheidung. Danach zeigt uns die Ostküste Bohlenwege, Schären, einen Leuchtturm und einen Abendhimmel, für den man ein Meeting gerne früher beenden würde - Sven sitzt zu dem Zeitpunkt allerdings noch im Call...

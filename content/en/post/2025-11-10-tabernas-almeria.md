@@ -2,7 +2,8 @@
 date: 2025-11-10T2:58:08-04:00
 description: "Through Europe's Hollywood in the Tabernas desert, meeting eight other trucks in Almería - and onto the ferry"
 featured_image: "/images/blog/2025-11-tabernas-almeria/tabernas-02.jpeg"
-tags: ["truck", "travel", "spain", "tabernas", "morocco", "ferry"]
+tags: ["truck", "travel", "spain", "tabernas", "morocco", "ferry", "season-1"]
+countries: ["es"]
 title: "Tabernas and Almería 🇪🇸 - Last Day in Europe"
 summary: |
     We hike through canyons where half of film history was shot, meet eight more trucks in the port of Almería - and the next morning we stand on Moroccan soil for the first time...

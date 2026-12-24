@@ -2,7 +2,8 @@
 date: 2025-11-23T2:58:08-04:00
 description: "We get stuck on purpose, practise recovery with sand ladders, tilt the cabs for maintenance - and end up in Aït-Ben-Haddou"
 featured_image: "/images/blog/2025-11-erg-chegaga/erg-chegaga-02.jpeg"
-tags: ["truck", "travel", "morocco", "erg-chegaga", "offroad", "recovery"]
+tags: ["truck", "travel", "morocco", "erg-chegaga", "offroad", "recovery", "season-1"]
+countries: ["ma"]
 title: "Erg Chegaga 🇲🇦 - Get Stuck, Get Out, Carry On"
 summary: |
     At the famous dunes of Erg Chegaga we get ourselves stuck on purpose in order to learn recovery. After that comes the last training point - and finally a mud-brick town you may recognise from a few films...

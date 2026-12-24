@@ -13,7 +13,16 @@ We started our journey by crossing Europe — taking it slow, getting used to li
 
 Before heading far away from workshops and easy roads, a few first days in Africa will expand our radius over the winter.
 
-The flags on [our homepage|(/en) will give you hints about where we’re heading — the [blog](/en/post) is always a few weeks behind…
+## Europe: Where We Stand
+
+![Map of Europe and North Africa with the visited countries highlighted](/images/route/europa-karte.jpeg)
+Orange: Season 1, blue: Season 2, purple: both seasons. Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, thank you!
+
+{{< seasons >}}
+
+## What Comes Next
+
+The flags on [our homepage](/en/) will give you hints about where we’re heading — the [blog](/en/post) is always a few weeks behind…
 
 We want to circumnavigate Africa if possible (down the west coast, up the east coast) - if the political situation allows it.
 

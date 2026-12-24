@@ -3,6 +3,7 @@ date: 2026-10-03T2:58:08-04:00
 description: "Familienwoche auf Kefalonia: Melissani-Höhle, eine Bootstour, ein Geburtstagsausflug zum Palast des Odysseus auf Ithaka, Meeresschildkröten, ein Gipfel mit Fahne und eine Fähre, die zu voll ist"
 featured_image: "/images/blog/2026-10-kefalonia-ithaka/melissani-lichtstrahl-tuerkis.jpeg"
 tags: ["truck", "travel", "griechenland", "kefalonia", "sami", "melissani", "ithaka", "argostoli", "poros", "season-2"]
+countries: ["gr"]
 title: "Kefalonia 🇬🇷 - Höhle, Odysseus und Schildkröten"
 summary: |
     Urlaub! Unsere Tochter ist da, und wir erkunden Kefalonia: eine Höhle mit Sonnenstrahlen, eine Bootstour, ein Geburtstagswunsch, der uns zum Palast des Odysseus nach Ithaka führt, Schildkröten und ein Berg, den wir zur Sicherheit erst hinunter- und dann wieder hinaufwandern. Zum Schluss gibt es noch eine Fähre, auf der wir gar nicht erst einen Platz bekommen...

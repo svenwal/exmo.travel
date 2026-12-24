@@ -3,6 +3,7 @@ date: 2026-10-03T2:58:08-04:00
 description: "A family week on Kefalonia: Melissani Cave, a boat trip, a birthday outing to the Palace of Odysseus on Ithaca, sea turtles, a summit with a flag and a ferry that is too full"
 featured_image: "/images/blog/2026-10-kefalonia-ithaka/melissani-lichtstrahl-tuerkis.jpeg"
 tags: ["truck", "travel", "greece", "kefalonia", "sami", "melissani", "ithaca", "argostoli", "poros", "season-2"]
+countries: ["gr"]
 title: "Kefalonia 🇬🇷 - Cave, Odysseus and Sea Turtles"
 summary: |
     Holiday! Our daughter has arrived and we explore Kefalonia: a cave with sunbeams, a boat trip, a birthday wish that takes us to the Palace of Odysseus on Ithaca, turtles and a mountain that we hike down first and then back up, just to be safe. To finish, there is a ferry on which we cannot even get a place...

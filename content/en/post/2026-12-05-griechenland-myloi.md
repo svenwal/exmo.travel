@@ -3,6 +3,7 @@ date: 2026-12-05T2:58:08-04:00
 description: "On the way to Elea Beach: rusty locomotives at an abandoned railway station in Myloi and a mountain road with countless hairpin bends and views across the Argolic Gulf"
 featured_image: "/images/blog/2026-12-myloi/myloi-dampflok-graffiti.jpeg"
 tags: ["truck", "travel", "greece", "peloponnese", "myloi", "lost-places", "season-2"]
+countries: ["gr"]
 title: "Peloponnese 🇬🇷 - End of the Line in Myloi and Many Hairpins"
 summary: |
     The weather on the west coast is supposed to be better, so we leave Nafplio for Elea Beach, where friends are waiting. We don't get very far at first: in Myloi, old locomotives stand among the trees, waiting for a train that isn't coming...

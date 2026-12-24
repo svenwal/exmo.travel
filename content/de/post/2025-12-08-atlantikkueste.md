@@ -2,7 +2,8 @@
 date: 2025-12-08T2:58:08-04:00
 description: "Die Gruppe trennt sich, wir fahren westwärts an den Atlantik, drehen die Roomtour - und laufen am Ende doch noch durch die Medina von Marrakesch"
 featured_image: "/images/blog/2025-12-atlantikkueste/aquermoud-02.jpeg"
-tags: ["truck", "travel", "marokko", "atlantik", "essaouira", "marrakesch"]
+tags: ["truck", "travel", "marokko", "atlantik", "essaouira", "marrakesch", "season-1"]
+countries: ["ma"]
 title: "Atlantikküste 🇲🇦 - eigene Wege, Strand und die Medina"
 summary: |
     Nach 17 gemeinsamen Tagen trennen sich die Wege. Wir fahren an die Küste, haben das Meer fast für uns allein, nehmen endlich die Roomtour auf - und finden in Marrakesch schließlich doch noch einen Weg in die Medina...

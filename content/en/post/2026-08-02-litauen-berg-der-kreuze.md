@@ -3,6 +3,7 @@ date: 2026-08-02T2:58:08-04:00
 description: "The Hill of Crosses, a car park at a lake and a pitch with a view of a water ski track"
 featured_image: "/images/blog/2026-08-litauen/kreuzeberg-01.jpeg"
 tags: ["truck", "travel", "lithuania", "hill-of-crosses", "kurtuvenai", "water-skiing", "season-2"]
+countries: ["lt"]
 title: "Lithuania 🇱🇹 - Hill of Crosses and water skiing"
 summary: |
     Hardly have we left Riga behind when the next country is on the programme. First one of the most surreal places of the trip, then into nature and finally to a pitch where the television is a window - and the stars are water skiing...

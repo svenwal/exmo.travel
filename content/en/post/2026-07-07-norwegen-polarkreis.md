@@ -2,7 +2,8 @@
 date: 2026-07-07T2:58:08-04:00
 description: "Carved trolls near Steinkjer, four suspension bridges and a mud field, the Arctic Circle Center - and a landslide that changes the plan"
 featured_image: "/images/blog/2026-07-norwegen-polarkreis/arctic-circle-center-02.jpeg"
-tags: ["truck", "travel", "norway", "arctic-circle", "saltstraumen", "hiking"]
+tags: ["truck", "travel", "norway", "arctic-circle", "saltstraumen", "hiking", "season-2"]
+countries: ["no"]
 title: "Heading North 🇳🇴 - Arctic Circle, Bridges and a Landslide"
 summary: |
     The decision is made: we are carrying on north. Along the way we hike across four suspension bridges, reach the one place in Norway I absolutely wanted a photo of - and then a landslide closes the road...

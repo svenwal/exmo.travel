@@ -9,3 +9,24 @@ other = "Next post"
 
 [postNavigation]
 other = "Post navigation"
+
+[allPosts]
+other = "All posts"
+
+[seasonNavigation]
+other = "Seasons"
+
+[oldestFirst]
+other = "Oldest first"
+
+[newestFirst]
+other = "Newest first"
+
+[pagination]
+other = "Pages"
+
+[previousPage]
+other = "Previous page"
+
+[nextPage]
+other = "Next page"

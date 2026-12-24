@@ -2,7 +2,8 @@
 date: 2026-03-02T2:58:08-04:00
 description: "The Puente Nuevo in Ronda, karst landscape in El Torcal - and a forest full of fallen trees"
 featured_image: "/images/blog/2026-03-ronda-torcal/ronda-02.jpeg"
-tags: ["truck", "travel", "spain", "andalusia", "ronda", "el-torcal", "hiking"]
+tags: ["truck", "travel", "spain", "andalusia", "ronda", "el-torcal", "hiking", "season-1"]
+countries: ["es"]
 title: "Ronda and El Torcal 🇪🇸 - Bridge, Karst and Storm Damage"
 summary: |
     We walk across Ronda twice, work our way down the path to the abandoned building, climb through a karst landscape in El Torcal - and see in the forest what the recent storms have done...

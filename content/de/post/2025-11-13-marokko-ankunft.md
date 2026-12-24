@@ -2,7 +2,8 @@
 date: 2025-11-13T2:58:08-04:00
 description: "Ein Platten auf der ersten Piste, der Bazar von Erfoud - und ab jetzt geht es nur noch über Pisten"
 featured_image: "/images/blog/2025-11-marokko-ankunft/er-rissani-02.jpeg"
-tags: ["truck", "travel", "marokko", "offroad", "wueste", "erfoud"]
+tags: ["truck", "travel", "marokko", "offroad", "wueste", "erfoud", "season-1"]
+countries: ["ma"]
 title: "Marokko 🇲🇦 - Platten, Bazar und ab von der Straße"
 summary: |
     Wir fahren auf die erste Piste und haben nach wenigen Metern einen Platten, decken uns auf dem Bazar von Erfoud ein, weil es danach tagelang gar nichts mehr gibt - und üben das Fahren auf fünf Zentimeter genau...

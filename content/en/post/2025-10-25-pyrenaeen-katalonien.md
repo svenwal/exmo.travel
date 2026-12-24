@@ -2,7 +2,8 @@
 date: 2025-10-25T2:58:08-04:00
 description: "A truck wash near Lleida, a bent solar panel in the Monegros semi-desert and flamingos in the Ebro delta"
 featured_image: "/images/blog/2025-10-pyrenaeen-katalonien/ebro-delta-02.jpeg"
-tags: ["truck", "travel", "spain", "catalonia", "monegros", "ebro"]
+tags: ["truck", "travel", "spain", "catalonia", "monegros", "ebro", "season-1"]
+countries: ["es"]
 title: "Spain 🇪🇸 - from the Truck Wash into the Semi-Desert"
 summary: |
     Mammothon gets a shower first, then we drive straight through a storm into the Monegros - and discover, on opening the roof hatch, that the wind up there has been busy...

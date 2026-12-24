@@ -2,7 +2,8 @@
 date: 2026-02-08T2:58:08-04:00
 description: "Ein Stellplatz in der letzten Ecke, Bootstour in der Ria Formosa, Flucht vor dem Wetter nach Norden - und Salamanca"
 featured_image: "/images/blog/2026-02-olhao-extremadura/salamanca-02.jpeg"
-tags: ["truck", "travel", "portugal", "spanien", "salamanca", "extremadura"]
+tags: ["truck", "travel", "portugal", "spanien", "salamanca", "extremadura", "season-1"]
+countries: ["pt", "es"]
 title: "Olhão und Extremadura 🇵🇹🇪🇸 - Flucht vor dem Wetter"
 summary: |
     Wir bleiben noch einmal in der Region Faro, machen eine Bootstour durch die Ria Formosa - und beerdigen dann unsere geplante Route, weil das Wetter auf der iberischen Halbinsel einfach nicht zur Ruhe kommt...

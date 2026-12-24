@@ -2,7 +2,8 @@
 date: 2026-03-15T2:58:08-04:00
 description: "Valencia for the third time - this time in the middle of Las Fallas, then fog near Barcelona and a last stop on the Costa Brava"
 featured_image: "/images/blog/2026-03-valencia-katalonien/valencia-02.jpeg"
-tags: ["truck", "travel", "spain", "valencia", "catalonia", "costa-brava"]
+tags: ["truck", "travel", "spain", "valencia", "catalonia", "costa-brava", "season-1"]
+countries: ["es"]
 title: "Valencia and Catalonia 🇪🇸 - Fallas, Fog and Farewell"
 summary: |
     In Valencia we walk into another festival we had not planned for. Afterwards we drive towards Barcelona in the best weather - except the one mountain we end up on is completely socked in with fog...

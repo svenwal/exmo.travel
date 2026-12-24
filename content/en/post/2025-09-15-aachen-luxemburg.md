@@ -2,7 +2,8 @@
 date: 2025-09-15T2:58:08-04:00
 description: "We meet up with fellow Krug owners after exploring Aachen"
 featured_image: "/images/blog/2025-09-aachen-luxemburg/cover-luxemburg.jpeg"
-tags: ["truck", "travel", "luxembourg", "aachen", "expedition_vehicles"]
+tags: ["truck", "travel", "luxembourg", "aachen", "expedition_vehicles", "season-1"]
+countries: ["de", "be", "lu"]
 title: "Everything Is Full of Expedition Vehicles Here 🇱🇺"
 summary: |
     We make a detour via Aachen, then travel through Belgium to Luxembourg and meet up with many other Krug owners

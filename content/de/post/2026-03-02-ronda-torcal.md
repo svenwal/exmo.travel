@@ -2,7 +2,8 @@
 date: 2026-03-02T2:58:08-04:00
 description: "Die Neue Brücke von Ronda, Karstlandschaft im El Torcal - und ein Wald voller umgestürzter Bäume"
 featured_image: "/images/blog/2026-03-ronda-torcal/ronda-02.jpeg"
-tags: ["truck", "travel", "spanien", "andalusien", "ronda", "el-torcal", "wandern"]
+tags: ["truck", "travel", "spanien", "andalusien", "ronda", "el-torcal", "wandern", "season-1"]
+countries: ["es"]
 title: "Ronda und El Torcal 🇪🇸 - Brücke, Karst und Sturmschäden"
 summary: |
     Wir laufen zweimal quer durch Ronda, arbeiten uns bis hinunter zum Lost Place, klettern im El Torcal durch eine Karstlandschaft - und sehen im Wald, was die Stürme der letzten Wochen angerichtet haben...

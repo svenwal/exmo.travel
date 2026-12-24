@@ -3,6 +3,7 @@ date: 2026-11-06T2:58:08-04:00
 description: "Through mountain villages because the sat nav doesn't know the new motorway, olive oil near Kouloura, off-season Vergina with a hiking dog and a chafed brake hose that sends us to a truck workshop in Larisa"
 featured_image: "/images/blog/2026-11-vergina-larisa/vergina-nebel-tal.jpeg"
 tags: ["truck", "travel", "greece", "macedonia", "vergina", "larisa", "workshop", "season-2"]
+countries: ["gr"]
 title: "Greece 🇬🇷 - Vergina and Pffft in Larisa"
 summary: |
     Right across the mountains heading east, quite literally thanks to the sat nav. After fresh olive oil and two nights in an almost empty Vergina, Saskia finds a new hiking companion. And then the Mammothon makes a noise you never want to hear: Pffffffffffft...

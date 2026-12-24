@@ -3,6 +3,7 @@ date: 2026-11-27T2:58:08-04:00
 description: "Ohne stabiles Internet keine Kundentermine: Wir lassen die Türkei hinter uns, übernachten am Strand von Fanari, treffen Flamingos und einen gestrandeten Franzosen und fahren durch Unwetter und Hochwasser nach Korinth"
 featured_image: "/images/blog/2026-11-rueckreise/fanari-lou-mole.jpeg"
 tags: ["truck", "travel", "griechenland", "tuerkei", "fanari", "nea-iraklitsa", "flamingos", "unwetter", "season-2"]
+countries: ["tr", "gr"]
 title: "Griechenland 🇬🇷 - Zurück vor dem Winter, Flamingos und Hochwasser"
 summary: |
     Manche Entscheidungen trifft man lieber nicht, aber manchmal bleibt keine andere Wahl: Die Türkei muss warten, und wir fahren vor dem Winter zurück nach Griechenland. Unterwegs gibt es Flamingos, ein leeres Strandörtchen und Unwetterwarnungen auf dem Handy, und plötzlich steht das Mammothon im Hochwasser...

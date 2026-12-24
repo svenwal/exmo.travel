@@ -2,7 +2,8 @@
 date: 2025-11-17T2:58:08-04:00
 description: "Radwechsel-Training bei 170 Kilo pro Rad, Dünen bis zum Horizont, der Tajine-Berg und die erste gelungene Milchstraße"
 featured_image: "/images/blog/2025-11-marokko-wueste/et-taous-02.jpeg"
-tags: ["truck", "travel", "marokko", "wueste", "offroad", "fotografie"]
+tags: ["truck", "travel", "marokko", "wueste", "offroad", "fotografie", "season-1"]
+countries: ["ma"]
 title: "Marokko 🇲🇦 - Sand, Training und die Milchstraße"
 summary: |
     Wir üben in aller Ruhe, was wir vorher schon unfreiwillig gelernt hatten, wachen zwischen Dünen mit Blick auf einen Berg in Tajine-Form auf - und nachts bekomme ich die Milchstraße endlich so aufs Bild, wie sie wirklich aussieht...

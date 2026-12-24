@@ -2,7 +2,8 @@
 date: 2025-12-15T2:58:08-04:00
 description: "Ein Tor mit Loch, halbvolle Akkus, 30 Stunden Verspätung - und ein Getriebe, das ausgerechnet auf der Fährrampe streikt"
 featured_image: "/images/blog/2025-12-zurueck-europa/tanger-med-02.jpeg"
-tags: ["truck", "travel", "marokko", "faehre", "panne"]
+tags: ["truck", "travel", "marokko", "faehre", "panne", "season-1"]
+countries: ["ma"]
 title: "Zurück nach Europa 🇲🇦 - Pleiten, Pech und Pannen"
 summary: |
     Der Abschied von Marokko fällt schwer genug - und dann beginnt eine kleine Serie von Missgeschicken, die ausgerechnet auf der Rampe zur Fähre ihren Höhepunkt findet...

@@ -3,6 +3,7 @@ date: 2026-08-02T2:58:08-04:00
 description: "Der Berg der Kreuze, ein Parkplatz am Badesee und ein Stellplatz mit Blick auf eine Wasserskibahn"
 featured_image: "/images/blog/2026-08-litauen/kreuzeberg-01.jpeg"
 tags: ["truck", "travel", "litauen", "berg-der-kreuze", "kurtuvenai", "wasserski", "season-2"]
+countries: ["lt"]
 title: "Litauen 🇱🇹 - Berg der Kreuze und Wasserski"
 summary: |
     Kaum haben wir Riga hinter uns gelassen, steht das nächste Land auf dem Programm. Erst geht es zu einem der surrealsten Orte der Reise, dann in die Natur und am Ende auf einen Stellplatz, bei dem der Fernseher aus dem Fenster besteht - und die Hauptdarsteller Wasserski fahren...

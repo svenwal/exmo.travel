@@ -3,6 +3,7 @@ date: 2026-09-25T2:58:08-04:00
 description: "By ferry from Brindisi to Greece, a night between salt pans and flamingos near Tourlida, across the bridge at Patras and onto the water once more to Kefalonia, where we live in a proper house for two weeks"
 featured_image: "/images/blog/2026-09-griechenland-kefalonia/patras-rio-antirrio-bruecke.jpeg"
 tags: ["truck", "travel", "greece", "igoumenitsa", "tourlida", "patras", "kefalonia", "sami", "season-2"]
+countries: ["gr"]
 title: "Greece 🇬🇷 - Ferry, Salt Pans and Kefalonia"
 summary: |
     Goodbye Italy, hello Greece: We drive Mammothon onto a floating multi-storey car park, meet its previous owners there, arrive in the middle of the night and find a pitch where we are practically parked in the sea. Add the first proper Greek meal, an imposing bridge, another ferry and a holiday house with several floors that we first have to get used to...

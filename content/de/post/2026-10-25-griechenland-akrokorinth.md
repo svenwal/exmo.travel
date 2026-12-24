@@ -3,6 +3,7 @@ date: 2026-10-25T2:58:08-04:00
 description: "Akrokorinth ohne Hund: Saskia geht zuerst allein, wir übernachten oben am Berg, erkunden am Morgen die riesige Festung und landen auf dem Rückweg mitten in einem Dorffest"
 featured_image: "/images/blog/2026-10-akrokorinth/akrokorinth-mauerringe.jpeg"
 tags: ["truck", "travel", "griechenland", "peloponnes", "korinth", "akrokorinth", "season-2"]
+countries: ["gr"]
 title: "Peloponnes 🇬🇷 - Akrokorinth und ein Dorffest"
 summary: |
     Lange genug haben wir Akrokorinth vom Campingplatz aus bewundert, jetzt geht es hinauf. Oben erwartet uns ein Tor, eine sehr bestimmte Aufsicht und eine Festung, die viel größer ist als gedacht. Und auf dem Rückweg hat das Dorf, das Sven extra gemieden hat, andere Pläne...

@@ -2,7 +2,8 @@
 date: 2026-07-07T2:58:08-04:00
 description: "Geschnitzte Trolle bei Steinkjer, vier Hängebrücken und ein Matschfeld, das Arctic Circle Center - und ein Erdrutsch, der die Pläne ändert"
 featured_image: "/images/blog/2026-07-norwegen-polarkreis/arctic-circle-center-02.jpeg"
-tags: ["truck", "travel", "norwegen", "polarkreis", "saltstraumen", "wandern"]
+tags: ["truck", "travel", "norwegen", "polarkreis", "saltstraumen", "wandern", "season-2"]
+countries: ["no"]
 title: "Nach Norden 🇳🇴 - Polarkreis, Brücken und ein Erdrutsch"
 summary: |
     Die Entscheidung ist gefallen: Es geht weiter nach Norden. Unterwegs wandern wir über vier Hängebrücken, erreichen den einen Ort, an dem ich unbedingt ein Foto machen wollte - und dann sperrt ein Erdrutsch die Straße...

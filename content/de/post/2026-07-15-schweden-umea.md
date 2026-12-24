@@ -2,7 +2,8 @@
 date: 2026-07-15T2:58:08-04:00
 description: "Vom bergigen Westen Schwedens mit zwei Zwischenstopps in Fredrika und Tavelsjö bis an den Bottnischen Meerbusen"
 featured_image: "/images/blog/2026-07-schweden-umea/tavelsjoe-07.jpeg"
-tags: ["truck", "travel", "schweden", "umea", "tavelsjoe", "wandern"]
+tags: ["truck", "travel", "schweden", "umea", "tavelsjoe", "wandern", "season-2"]
+countries: ["se"]
 title: "Schweden 🇸🇪 - an den Bottnischen Meerbusen"
 summary: |
     Der bergige Westen liegt hinter uns, jetzt geht es quer durch Västerbotten bis ans Meer. Zwei Zwischenstopps, zwei Wanderungen, eine überraschend gute Pizza - und am Ende ein Campingplatz, der so gar nicht unser Ding ist...

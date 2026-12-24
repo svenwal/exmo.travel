@@ -2,7 +2,8 @@
 date: 2026-06-30T2:58:08-04:00
 description: "A lake unchanged in ten years, up onto the Strynfjellet - and finally the Trollstigen"
 featured_image: "/images/blog/2026-06-norwegen-trollstigen/trollstigen-02.jpeg"
-tags: ["truck", "travel", "norway", "trollstigen", "geiranger", "pass"]
+tags: ["truck", "travel", "norway", "trollstigen", "geiranger", "pass", "season-2"]
+countries: ["no"]
 title: "Strynfjellet and Trollstigen 🇳🇴 - Two Highlights in One Day"
 summary: |
     We restock straight from the farm, stand beside a lake that is just as beautiful as it was ten years ago - and then finally drive the one place we had skipped on every previous Norway trip...

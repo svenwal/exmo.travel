@@ -3,6 +3,7 @@ date: 2026-11-22T2:58:08-04:00
 description: "Über die zähe Grenze in die Türkei, ein Parkplatz beim Reisemobilbauer, ein Weihnachtsmarkt, der keiner ist, und Käsekuchen am Galataturm in Istanbul"
 featured_image: "/images/blog/2026-11-istanbul/istanbul-lichterketten.jpeg"
 tags: ["truck", "travel", "tuerkei", "istanbul", "galataturm", "grenze", "season-2"]
+countries: ["tr"]
 title: "Istanbul 🇹🇷 - Grenzwartezeit und Käsekuchen am Galataturm"
 summary: |
     Wir verlassen die EU, warten drei Stunden vor einer Passkontrolle und landen in Istanbul auf einem Weihnachtsmarkt, der keiner ist. Gut, dass es dort Käsekuchen gibt...

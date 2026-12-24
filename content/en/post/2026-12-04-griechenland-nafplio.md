@@ -3,6 +3,7 @@ date: 2026-12-04T2:58:08-04:00
 description: "A little hop to Nafplio: parking right by the harbour, fortresses with plenty of steps, an old town dressed up for Christmas and a coastal path that makes us stay longer"
 featured_image: "/images/blog/2026-12-nafplio/nafplio-felsentunnel.jpeg"
 tags: ["truck", "travel", "greece", "peloponnese", "nafplio", "season-2"]
+countries: ["gr"]
 title: "Peloponnese 🇬🇷 - Nafplio, Fortresses and a Coastal Path"
 summary: |
     After the storm in Corinth, we only want to hop a little further, because Nafplio came recommended. We park right by the harbour, climb up to fortresses and stroll through a Christmassy old town. And suddenly the short detour turns into a few days...

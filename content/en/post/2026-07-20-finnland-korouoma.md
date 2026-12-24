@@ -2,7 +2,8 @@
 date: 2026-07-20T2:58:08-04:00
 description: "Via Kalix and across the border into Finland, a first night in Posio and a very lonely hike in the Korouoma"
 featured_image: "/images/blog/2026-07-finnland-korouoma/korouoma-07.jpeg"
-tags: ["truck", "travel", "finland", "lapland", "posio", "hiking"]
+tags: ["truck", "travel", "finland", "lapland", "posio", "hiking", "season-2"]
+countries: ["fi"]
 title: "Finland 🇫🇮 - goats, borders and bear droppings"
 summary: |
     Time for the next country. On the way there we briefly become involuntary animal rescuers, at the border we miss out on the cheap diesel, and in the Korouoma we do not meet a single other person for hours. What we do find instead, over and over again...

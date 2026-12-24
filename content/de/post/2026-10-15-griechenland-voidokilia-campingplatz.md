@@ -3,6 +3,7 @@ date: 2026-10-15T2:58:08-04:00
 description: "Wilde Küste bei Pyrgos Dirou, die pilzförmige Bucht von Voidokilia, ein Strand mit geschlossener Bar und neuen Nachbarn und zwei Tage Campingplatz mit Großputz und Katzenbesuch"
 featured_image: "/images/blog/2026-10-messenien-voidokilia/strand-mammothon-sonnenuntergang.jpeg"
 tags: ["truck", "travel", "griechenland", "peloponnes", "pyrgos-dirou", "voidokilia", "navarino", "camping", "season-2"]
+countries: ["gr"]
 title: "Peloponnes 🇬🇷 - Voidokilia und ein Tag voller Putzlappen"
 summary: |
     Vom südlichsten Punkt geht es langsam wieder nach Norden: Wir parken direkt am Meer, Saskia klettert zur Burg Navarino und wandert zur Ochsenbauch-Bucht, und abends teilen wir uns einen Strand mit ungewöhnlichen Nachbarn. Dann gibt es zwei Nächte Campingplatz, einen Großputz fürs Mammothon und Besuch von sehr neugierigen Katzen...

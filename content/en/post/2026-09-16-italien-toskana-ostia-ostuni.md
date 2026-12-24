@@ -3,6 +3,7 @@ date: 2026-09-16T2:58:08-04:00
 description: "Three weeks of Italy: a week of vineyard idyll near Certaldo in Tuscany, Ostia Antica at the gates of Rome with Lou in a backpack and a storm that Sven misses in Dublin, and finally across the country to Apulia, to the olive trees and the White City of Ostuni"
 featured_image: "/images/blog/2026-09-italien-toskana-ostia-ostuni/ostuni-weisse-stadt.jpeg"
 tags: ["truck", "travel", "italy", "tuscany", "certaldo", "ostia-antica", "rome", "apulia", "ostuni", "season-2"]
+countries: ["it"]
 title: "Italy 🇮🇹 - Tuscany, Ostia Antica and the White City"
 summary: |
     Three weeks of Italy in one go: a week in Tuscany on a vineyard with a very narrow gate, a visit to the ruins of Ostia Antica with Lou in a backpack while Sven pops over to sample Irish weather, and a drive across the country to Apulia. There an olive farm, a flight to Zurich and a town we had not even put on the list are waiting, and it still knocks us off our feet...

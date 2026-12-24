@@ -2,7 +2,8 @@
 date: 2026-04-24T2:58:08-04:00
 description: "Fifty kilometres of Mammutmarsch in Vienna, the Nasenweg at kilometre 25 - and two weeks without Mammothon while it sits in the workshop"
 featured_image: "/images/blog/2026-04-wien-schladming/wien-02.jpeg"
-tags: ["truck", "travel", "austria", "vienna", "schladming", "mammutmarsch"]
+tags: ["truck", "travel", "austria", "vienna", "schladming", "mammutmarsch", "season-1"]
+countries: ["at"]
 title: "Vienna and Schladming 🇦🇹 - Fifty Kilometres and a Workshop"
 summary: |
     After the 30 kilometres in Madrid we move up a level and take on 50. At kilometre 25 the Nasenweg is waiting - and afterwards Mammothon spends two weeks in the workshop...

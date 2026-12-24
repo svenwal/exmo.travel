@@ -2,7 +2,8 @@
 date: 2026-03-07T2:58:08-04:00
 description: "Caves and plateau in the badlands near Marchal, a faulty alarm system - and a viewpoint that several signs warn you about"
 featured_image: "/images/blog/2026-03-badlands-murcia/alhama-de-murcia-02.jpeg"
-tags: ["truck", "travel", "spain", "badlands", "murcia", "offroad"]
+tags: ["truck", "travel", "spain", "badlands", "murcia", "offroad", "season-1"]
+countries: ["es"]
 title: "Badlands 🇪🇸 - Marchal, Murcia and a Long Night"
 summary: |
     The landscape near Marchal is something special - and thanks to a faulty factory alarm, so unfortunately is the night. Afterwards we drive up to a viewpoint that several signs warn you about...

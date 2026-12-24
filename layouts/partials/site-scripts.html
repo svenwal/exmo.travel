@@ -79,4 +79,37 @@
     .post-nav-prev { left: 1rem; }
     .post-nav-next { right: 1rem; }
   }
+  /* Season switch on the blog, season and route pages */
+  .season-nav { max-width: 64rem; margin: 1.5rem auto 0; text-align: left; }
+  .season-nav a { color: #6c71c4; text-decoration: none; }
+  .season-all { display: table; margin: 0 auto 1rem; padding: .4rem 1.25rem; border: 1px solid #93a1a1; border-radius: 2rem; }
+  .season-cards { display: flex; flex-wrap: wrap; gap: 1rem; }
+  .season-card { flex: 1 1 18rem; box-sizing: border-box; padding: .75rem 1.25rem; border: 1px solid #eee8d5; border-radius: .5rem; font-size: 1rem; line-height: 1.5; color: #657b83; }
+  .season-title { display: block; font-size: 1.35rem; font-weight: 700; }
+  .season-nav .is-current { border-color: #6c71c4; background-color: #eee8d5; }
+  .season-sort { text-align: center; margin: 1.5rem 0 0; }
+  .season-sort a { display: inline-block; padding: .4rem 1.25rem; border: 1px solid #93a1a1; border-radius: 2rem; color: #6c71c4; text-decoration: none; }
+  .season-links a { color: inherit; text-decoration: none; }
+  /* Blog overviews (all posts and seasons): darker background, two equally high cards per row */
+  .blog-overview { background-color: #e6dfc8; }
+  .blog-overview .season-card { background-color: #fdf6e3; border-color: #d9d2bb; }
+  .blog-overview .season-card.is-current { border-color: #6c71c4; box-shadow: 0 0 0 2px #6c71c4; }
+  .blog-overview .season-all, .blog-overview .season-sort a { background-color: #fdf6e3; }
+  .post-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; max-width: 64rem; margin: 2rem auto; }
+  @media screen and (min-width: 48em) { .post-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .post-card { display: flex; flex-direction: column; padding: 1.25rem; border-radius: .5rem; background-color: #fdf6e3; box-shadow: 0 1px 4px rgba(0, 43, 54, .15); color: #586e75; }
+  .post-card-date { font-size: .8rem; }
+  .post-card-title, .post-card-teaser, .post-card-caption { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+  .post-card-title { -webkit-line-clamp: 2; height: 2.6em; margin: .35rem 0 .75rem; font-size: 1.3rem; line-height: 1.3; }
+  .post-card-title a { color: #073642; text-decoration: none; }
+  .post-card-teaser { -webkit-line-clamp: 4; height: 6em; margin: 0 0 1rem; font-size: .95rem; line-height: 1.5; }
+  .post-card-picture { display: block; position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: .25rem; background-color: #eee8d5; }
+  .post-card-backdrop { position: absolute; inset: -2rem; background-position: center; background-size: cover; filter: blur(18px) brightness(.85); }
+  .post-card-picture img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; }
+  .post-card-caption { -webkit-line-clamp: 1; height: 1.5em; margin: .5rem 0 .75rem; font-size: .85rem; line-height: 1.5; }
+  .post-card-more { align-self: flex-start; padding: .3rem .9rem; border: 1px solid #93a1a1; border-radius: 2rem; font-size: .8rem; color: #6c71c4; text-decoration: none; }
+  .pages { display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: .5rem; max-width: 64rem; margin: 2rem auto; }
+  .pages a { display: flex; flex-direction: column; justify-content: center; align-items: center; box-sizing: border-box; min-width: 3rem; max-width: 9rem; padding: .5rem .75rem; border: 1px solid #d9d2bb; border-radius: .5rem; background-color: #fdf6e3; color: #6c71c4; text-decoration: none; }
+  .pages a.is-current { border-color: #6c71c4; box-shadow: 0 0 0 2px #6c71c4; font-weight: 700; }
+  .pages-flags { margin-top: .25rem; font-size: .85rem; line-height: 1.4; text-align: center; }
 </style>

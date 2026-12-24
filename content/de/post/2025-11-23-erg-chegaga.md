@@ -2,7 +2,8 @@
 date: 2025-11-23T2:58:08-04:00
 description: "Wir fahren uns mit Absicht fest, üben das Bergen mit Sandblechen, kippen die Kabinen zur Wartung - und stehen dann in Aït-Ben-Haddou"
 featured_image: "/images/blog/2025-11-erg-chegaga/erg-chegaga-02.jpeg"
-tags: ["truck", "travel", "marokko", "erg-chegaga", "offroad", "bergung"]
+tags: ["truck", "travel", "marokko", "erg-chegaga", "offroad", "bergung", "season-1"]
+countries: ["ma"]
 title: "Erg Chegaga 🇲🇦 - festfahren, bergen, weiterfahren"
 summary: |
     An den berühmten Dünen von Erg Chegaga fahren wir uns absichtlich fest, um das Bergen zu lernen. Danach folgt der letzte Trainingspunkt - und zum Schluss eine Lehmstadt, die man aus einigen Filmen kennt...

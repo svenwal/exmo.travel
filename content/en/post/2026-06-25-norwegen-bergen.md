@@ -2,7 +2,8 @@
 date: 2026-06-25T2:58:08-04:00
 description: "Over a pass to Rysstad, a squealing belt, Bergen at last - and a circle closing after ten years at the Briksdalsbreen"
 featured_image: "/images/blog/2026-06-norwegen-bergen/briksdalsbreen-02.jpeg"
-tags: ["truck", "travel", "norway", "bergen", "briksdalsbreen", "workshop"]
+tags: ["truck", "travel", "norway", "bergen", "briksdalsbreen", "workshop", "season-2"]
+countries: ["no"]
 title: "Bergen and the Briksdalsbreen 🇳🇴 - A Circle Closes"
 summary: |
     A new noise keeps us company over the pass, so in Bergen the workshop comes before the sightseeing. And at the Briksdalsbreen we stand at the same glacier we visited ten years ago...

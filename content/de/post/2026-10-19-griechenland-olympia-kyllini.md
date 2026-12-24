@@ -3,6 +3,7 @@ date: 2026-10-19T2:58:08-04:00
 description: "Antikes Olympia ohne Hund, eine einsame Hochebene bei Goura, Offroad um den Kyllini mit Schnee und Hermeshöhle und ein Stellplatz bei wilden Pferden, den wir fast nicht erreicht hätten"
 featured_image: "/images/blog/2026-10-olympia-kyllini/kyllini-mammothon-schnee.jpeg"
 tags: ["truck", "travel", "griechenland", "peloponnes", "olympia", "kyllini", "offroad", "wildpferde", "season-2"]
+countries: ["gr"]
 title: "Peloponnes 🇬🇷 - Olympia, Kyllini und wilde Pferde"
 summary: |
     Antikes Olympia gibt es nur ohne Hund, also gehen wir nacheinander hinein. Danach geht es durch die Berge auf eine Hochebene und weiter auf einer ausgewaschenen Piste rund um den Kyllini, vorbei an Schnee und einer Höhle. Und dann kommt die Stelle, an der Sven... aber seht selbst.

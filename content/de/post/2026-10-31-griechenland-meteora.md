@@ -3,6 +3,7 @@ date: 2026-10-31T2:58:08-04:00
 description: "Nach ein paar Tagen auf einem schlechten Campingplatz bei Athen geht es nach Norden zu den Meteora-Klöstern, die auf riesigen Felstürmen über Kalambaka thronen"
 featured_image: "/images/blog/2026-10-meteora/meteora-varlaam-nah.jpeg"
 tags: ["truck", "travel", "griechenland", "thessalien", "meteora", "kloster", "season-2"]
+countries: ["gr"]
 title: "Thessalien 🇬🇷 - Die Klöster von Meteora"
 summary: |
     Nach Athen geht es wieder Richtung Norden, und zwar zu einem der berühmtesten Orte Griechenlands: Meteora. Klöster auf riesigen Felstürmen, an Stellen, an denen man vielleicht klettern würde, aber sicher kein Haus bauen. Geschweige denn ein ganzes Kloster...

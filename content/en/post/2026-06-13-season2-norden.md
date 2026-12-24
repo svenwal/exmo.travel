@@ -3,6 +3,7 @@ date: 2026-06-13T2:58:08-04:00
 description: "Season 2 starts heading north - the podcast's home turf in Eckernförde, an extended stay in Aarhus and a pitch on top of a dune"
 featured_image: "/images/blog/2026-06-season2-norden/vejers-strand-02.jpeg"
 tags: ["truck", "travel", "germany", "denmark", "aarhus", "season-2"]
+countries: ["de", "dk"]
 title: "Season 2 🇩🇪🇩🇰 - Heading North"
 summary: |
     The second season begins. We meet the podcast crew in their natural habitat, stay longer in Aarhus than planned - and in Vejers Strand finally take a photo we completely forgot about in Morocco...

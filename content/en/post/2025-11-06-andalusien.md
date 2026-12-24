@@ -2,7 +2,8 @@
 date: 2025-11-06T2:58:08-04:00
 description: "Hours through olive groves, a very steep climb near Álora, the Caminito del Rey - and an unplanned workshop visit"
 featured_image: "/images/blog/2025-11-andalusien/alora-02.jpeg"
-tags: ["truck", "travel", "spain", "andalusia", "malaga", "hiking"]
+tags: ["truck", "travel", "spain", "andalusia", "malaga", "hiking", "season-1"]
+countries: ["es"]
 title: "Andalusia 🇪🇸 - Olives, Caminito del Rey and a New Compressor"
 summary: |
     We drive for hours through the largest olive monoculture in the world, haul Mammothon up a climb of more than 20 percent, hike the Caminito del Rey - and end up staying at MAN considerably longer than planned...

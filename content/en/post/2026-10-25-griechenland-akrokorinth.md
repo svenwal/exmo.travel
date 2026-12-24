@@ -3,6 +3,7 @@ date: 2026-10-25T2:58:08-04:00
 description: "Acrocorinth without the dog: Saskia goes in alone first, we spend the night up on the mountain, explore the huge fortress in the morning and end up in the middle of a village festival on the way down"
 featured_image: "/images/blog/2026-10-akrokorinth/akrokorinth-mauerringe.jpeg"
 tags: ["truck", "travel", "greece", "peloponnese", "corinth", "acrocorinth", "season-2"]
+countries: ["gr"]
 title: "Peloponnese 🇬🇷 - Acrocorinth and a Village Festival"
 summary: |
     We've admired Acrocorinth from the campsite long enough, now it's time to go up. At the top we're greeted by a gate, a very assertive attendant and a fortress far bigger than expected. And on the way back, the village Sven had deliberately avoided has other plans...

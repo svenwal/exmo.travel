@@ -2,7 +2,8 @@
 date: 2026-04-07T2:58:08-04:00
 description: "Über den Hochtannbergpass ins tief verschneite Lechtal, Besuch von unserer Tochter - und ein Bauernhof, auf dem über LKWs gefachsimpelt wird"
 featured_image: "/images/blog/2026-04-zurueck-oesterreich/lechtal-02.jpeg"
-tags: ["truck", "travel", "oesterreich", "lechtal", "inzell", "schnee"]
+tags: ["truck", "travel", "oesterreich", "lechtal", "inzell", "schnee", "season-1"]
+countries: ["at"]
 title: "Zurück nach Österreich 🇦🇹 - Schnee im Lechtal"
 summary: |
     Ich suche einen Campingplatz im Lechtal aus und schaue dabei mal wieder nicht so genau auf die Anreise. Der Schnee wird tiefer und tiefer, Skifahrer sind überall - und dann kommt Besuch aus dem Allgäu...

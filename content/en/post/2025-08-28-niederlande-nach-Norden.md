@@ -2,7 +2,8 @@
 date: 2025-08-28T2:58:08-04:00
 description: "We keep driving further north in the Netherlands until we can’t go any further."
 featured_image: "/images/blog/2025-08-netherlands/vogelerkundung.jpeg"
-tags: ["truck", "travel", "netherlands"]
+tags: ["truck", "travel", "netherlands", "season-1"]
+countries: ["nl"]
 title: "Netherlands northbound 🇳🇱"
 summary: |
    From the IKEA of campers across two “seas” and through a marina all the way into the dunes.

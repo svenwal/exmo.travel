@@ -3,6 +3,7 @@ date: 2026-08-15T2:58:08-04:00
 description: "Ein schiefer Stellplatz im Erzgebirge, ein Homeoffice in Bayreuth und ein Wiedersehen mit Lous Schwester in Mering"
 featured_image: "/images/blog/2026-08-erzgebirge-bayreuth-mering/mering-schwestern-01.jpeg"
 tags: ["truck", "travel", "erzgebirge", "kammweg", "bayreuth", "mering", "schwabmuenchen", "season-2"]
+countries: ["de"]
 title: "Erzgebirge, Bayreuth und Mering 🇩🇪 - schief, satt und zu Hause"
 summary: |
     Ein Stellplatz im Erzgebirge, der so schief ist, dass selbst das Mammothon Höhenangst bekommt, ein Abend in Franken mit sehr leckerem Essen und eine Nacht, in der unsere Mägen anderer Meinung sind. Am Wochenende geht es dann in die alte Heimat, wo Lou ihre Schwester trifft...

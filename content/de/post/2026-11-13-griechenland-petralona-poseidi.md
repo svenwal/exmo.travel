@@ -3,6 +3,7 @@ date: 2026-11-13T2:58:08-04:00
 description: "Rund um Thessaloniki: ein grüner Hügel bei Petralona, eine riesige Tropfsteinhöhle und eine Woche am Strand von Poseidi mit verschwundenem Hund, Einkaufsfahrt über Schotter und Wasser, das plötzlich auf die Landzunge drückt"
 featured_image: "/images/blog/2026-11-chalkidiki/poseidi-landzunge.jpeg"
 tags: ["truck", "travel", "griechenland", "makedonien", "chalkidiki", "petralona", "poseidi", "hoehle", "strand", "season-2"]
+countries: ["gr"]
 title: "Chalkidiki 🇬🇷 - Petralona und der Strand von Poseidi"
 summary: |
     Ein paar Tage rund um Thessaloniki: Eine Wander-App, die uns querfeldein schicken will, eine Höhle, in die ein halbes Dorf passt, und eine Woche direkt am Strand. Ganz ruhig ist es allerdings nicht, erst verschwindet ein Hund und dann kommt das Wasser...

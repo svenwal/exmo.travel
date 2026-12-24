@@ -2,7 +2,8 @@
 date: 2026-07-17T2:58:08-04:00
 description: "In Umeå the decision falls for the big loop around the Gulf of Bothnia - and the Swedish east coast shows its quietest side"
 featured_image: "/images/blog/2026-07-schweden-ostkueste/bjuroeklubb-04.jpeg"
-tags: ["truck", "travel", "sweden", "umea", "bjuroklubb", "hiking"]
+tags: ["truck", "travel", "sweden", "umea", "bjuroklubb", "hiking", "season-2"]
+countries: ["se"]
 title: "Sweden 🇸🇪 - the decision falls in Umeå"
 summary: |
     Straight back through Sweden or the big loop via Finland? In Umeå the decision falls. After that the east coast shows us boardwalks, skerries, a lighthouse and an evening sky you would happily end a meeting early for - Sven, at that point, is still on a call...

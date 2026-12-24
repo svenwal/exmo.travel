@@ -2,7 +2,8 @@
 date: 2026-07-21T2:58:08-04:00
 description: "Ein ungeplanter Abstecher zurück Richtung Polarkreis - zu einer einsamen Hütte am Ala-Suolijärvi, wo ein neuer Steg gebaut wird"
 featured_image: "/images/blog/2026-07-finnland-ala-suolijaervi/steg-04.jpeg"
-tags: ["truck", "travel", "finnland", "lappland", "posio", "freunde"]
+tags: ["truck", "travel", "finnland", "lappland", "posio", "freunde", "season-2"]
+countries: ["fi"]
 title: "Finnland 🇫🇮 - eine Hütte mitten im Nirgendwo"
 summary: |
     Eigentlich wollten wir einen Freund in Helsinki besuchen. Der war allerdings im Urlaub - in seiner Hütte an einem See mitten in Lappland. Also programmieren wir das Navi neu, fahren noch einmal ein gutes Stück nach Norden und Sven baut den Rest des Tages an einem Steg...

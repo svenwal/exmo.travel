@@ -2,7 +2,8 @@
 date: 2026-07-20T2:58:08-04:00
 description: "Über Kalix und die Grenze nach Finnland, erste Nacht in Posio und eine sehr einsame Wanderung im Korouoma"
 featured_image: "/images/blog/2026-07-finnland-korouoma/korouoma-07.jpeg"
-tags: ["truck", "travel", "finnland", "lappland", "posio", "wandern"]
+tags: ["truck", "travel", "finnland", "lappland", "posio", "wandern", "season-2"]
+countries: ["fi"]
 title: "Finnland 🇫🇮 - Ziegen, Grenzen und Bärenkot"
 summary: |
     Zeit für das nächste Land. Auf dem Weg dorthin werden wir noch kurz zu unfreiwilligen Tierrettern, an der Grenze verpassen wir den günstigen Diesel, und im Korouoma treffen wir stundenlang keinen einzigen Menschen. Dafür finden wir etwas anderes - immer wieder...

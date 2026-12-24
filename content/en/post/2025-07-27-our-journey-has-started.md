@@ -2,7 +2,8 @@
 date: 2025-07-27T2:58:08-04:00
 description: "Our journey has begun - we're on the road"
 featured_image: "/images/blog/2025-07-27/Blick-aus-der-Kabine.jpeg"
-tags: ["truck", "travel", "germany", "austria"]
+tags: ["truck", "travel", "germany", "austria", "season-1"]
+countries: ["de", "at"]
 title: "Our Journey Has Begun!"
 summary: |
    For about two weeks now, we've done it – we're now traveling full-time and living wherever we want to be.

@@ -1,0 +1,25 @@
+{{/* Page numbers of the blog overviews, each with the flags of the countries on that page. They come from
+     "countries" in the front matter of the posts (ISO codes). Add a code here before using it in a post. */}}
+{{- $flagOf := dict "de" "🇩🇪" "at" "🇦🇹" "nl" "🇳🇱" "be" "🇧🇪" "lu" "🇱🇺" "fr" "🇫🇷" "es" "🇪🇸" "ma" "🇲🇦" "pt" "🇵🇹" "ch" "🇨🇭" "gb" "🇬🇧" "dk" "🇩🇰" "no" "🇳🇴" "se" "🇸🇪" "fi" "🇫🇮" "ee" "🇪🇪" "lv" "🇱🇻" "lt" "🇱🇹" "pl" "🇵🇱" "it" "🇮🇹" "gr" "🇬🇷" "tr" "🇹🇷" }}
+{{- $p := .Paginator }}
+{{- if gt $p.TotalPages 1 }}
+<nav class="pages sans-serif" aria-label="{{ i18n "pagination" }}">
+  {{- with $p.Prev }}<a class="pages-arrow" href="{{ .URL }}" rel="prev" aria-label="{{ i18n "previousPage" }}">&larr;</a>{{ end }}
+  {{- range $p.Pagers }}
+  {{- $flags := slice }}
+  {{- range .Pages.ByDate }}
+    {{- $post := . }}
+    {{- range .Params.countries }}
+      {{- $flag := index $flagOf . }}
+      {{- if not $flag }}{{ errorf "%s: unknown country %q, add it to layouts/partials/pagination-flags.html" $post.File.Path . }}{{ end }}
+      {{- if not (in $flags $flag) }}{{ $flags = $flags | append $flag }}{{ end }}
+    {{- end }}
+  {{- end }}
+  <a class="pages-number{{ if eq .PageNumber $p.PageNumber }} is-current{{ end }}" href="{{ .URL }}"{{ if eq .PageNumber $p.PageNumber }} aria-current="page"{{ end }}>
+    <span>{{ .PageNumber }}</span>
+    {{- with $flags }}<span class="pages-flags">{{ delimit . "" }}</span>{{ end }}
+  </a>
+  {{- end }}
+  {{- with $p.Next }}<a class="pages-arrow" href="{{ .URL }}" rel="next" aria-label="{{ i18n "nextPage" }}">&rarr;</a>{{ end }}
+</nav>
+{{- end }}

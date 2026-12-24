@@ -2,7 +2,8 @@
 date: 2026-07-15T2:58:08-04:00
 description: "From the mountainous west of Sweden via two stopovers in Fredrika and Tavelsjö all the way to the Gulf of Bothnia"
 featured_image: "/images/blog/2026-07-schweden-umea/tavelsjoe-07.jpeg"
-tags: ["truck", "travel", "sweden", "umea", "tavelsjo", "hiking"]
+tags: ["truck", "travel", "sweden", "umea", "tavelsjo", "hiking", "season-2"]
+countries: ["se"]
 title: "Sweden 🇸🇪 - to the Gulf of Bothnia"
 summary: |
     The mountainous west is behind us, now we head straight across Västerbotten to the sea. Two stopovers, two hikes, a surprisingly good pizza - and at the end a campsite that is really not our thing...

@@ -2,7 +2,8 @@
 date: 2026-04-29T2:58:08-04:00
 description: "Endlich wieder unterwegs - drei große Wanderungen im Pinzgau, die Krimmler Wasserfälle und ein letzter Stellplatz in Tirol"
 featured_image: "/images/blog/2026-04-pinzgau-tirol/wald-im-pinzgau-02.jpeg"
-tags: ["truck", "travel", "oesterreich", "pinzgau", "tirol", "wandern"]
+tags: ["truck", "travel", "oesterreich", "pinzgau", "tirol", "wandern", "season-1"]
+countries: ["at"]
 title: "Pinzgau und Tirol 🇦🇹 - endlich wieder unterwegs"
 summary: |
     Nach zwei Wochen Werkstatt sind wir endlich wieder auf der Straße. Im Pinzgau nehmen wir gleich drei große Wanderungen in Angriff - und über den Gerlospass geht es zum letzten Stellplatz in Österreich...

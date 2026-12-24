@@ -2,7 +2,8 @@
 date: 2026-06-25T2:58:08-04:00
 description: "Über einen Pass nach Rysstad, ein quietschender Riemen, endlich Bergen - und ein Kreis, der sich nach zehn Jahren am Briksdalsbreen schließt"
 featured_image: "/images/blog/2026-06-norwegen-bergen/briksdalsbreen-02.jpeg"
-tags: ["truck", "travel", "norwegen", "bergen", "briksdalsbreen", "werkstatt"]
+tags: ["truck", "travel", "norwegen", "bergen", "briksdalsbreen", "werkstatt", "season-2"]
+countries: ["no"]
 title: "Bergen und der Briksdalsbreen 🇳🇴 - ein Kreis schließt sich"
 summary: |
     Ein neues Geräusch begleitet uns über den Pass, in Bergen steht deshalb erstmal die Werkstatt vor dem Sightseeing. Und am Briksdalsbreen stehen wir zehn Jahre nach dem letzten Mal wieder am selben Gletscher...

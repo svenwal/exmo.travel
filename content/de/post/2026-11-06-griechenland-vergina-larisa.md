@@ -3,6 +3,7 @@ date: 2026-11-06T2:58:08-04:00
 description: "Durch Bergdörfer, weil das Navi die neue Autobahn nicht kennt, Olivenöl bei Kouloura, Nebensaison in Vergina mit Wanderhund und eine durchgescheuerte Bremsleitung, die uns in eine LKW-Werkstatt in Larisa bringt"
 featured_image: "/images/blog/2026-11-vergina-larisa/vergina-nebel-tal.jpeg"
 tags: ["truck", "travel", "griechenland", "makedonien", "vergina", "larisa", "werkstatt", "season-2"]
+countries: ["gr"]
 title: "Griechenland 🇬🇷 - Vergina und Pffft in Larisa"
 summary: |
     Quer durch die Berge Richtung Osten, dank Navi ganz wörtlich. Nach frischem Olivenöl und zwei Nächten in einem fast leeren Vergina findet Saskia einen neuen Wanderbegleiter. Und dann macht das Mammothon ein Geräusch, das man nicht hören möchte: Pffffffffffft...

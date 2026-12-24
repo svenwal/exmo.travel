@@ -3,6 +3,7 @@ date: 2026-08-06T2:58:08-04:00
 description: "Storks in Masuria, straight across Poland and working from home with a view of the Bastei in Saxon Switzerland"
 featured_image: "/images/blog/2026-08-polen-saechsische-schweiz/bastei-bruecke-01.jpeg"
 tags: ["truck", "travel", "poland", "masuria", "ukta", "saxon-switzerland", "bastei", "season-2"]
+countries: ["pl", "de"]
 title: "Poland 🇵🇱 and Saxon Switzerland 🇩🇪 - storks and rocks"
 summary: |
     Through the Suwałki Gap we head into Poland, where the storks in Masuria are firmly part of the inventory. A few hundred kilometres later we are back in Germany, between rocks and ladders - and Sven works with the most beautiful office view of the trip, but sadly no time to enjoy it...

@@ -3,6 +3,7 @@ date: 2026-11-13T2:58:08-04:00
 description: "Around Thessaloniki: a green hilltop near Petralona, a huge stalactite cave and a week on Poseidi beach with a missing dog, a shopping trip over gravel and water suddenly pushing onto the spit"
 featured_image: "/images/blog/2026-11-chalkidiki/poseidi-landzunge.jpeg"
 tags: ["truck", "travel", "greece", "macedonia", "chalkidiki", "petralona", "poseidi", "cave", "beach", "season-2"]
+countries: ["gr"]
 title: "Chalkidiki 🇬🇷 - Petralona and Poseidi Beach"
 summary: |
     A few days around Thessaloniki: a hiking app determined to send us cross-country, a cave big enough for half a village and a week right on the beach. It isn't all quiet, though: first a dog goes missing, and then the water comes...

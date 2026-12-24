@@ -3,6 +3,7 @@ date: 2026-12-04T2:58:08-04:00
 description: "Ein kleiner Hüpfer nach Nafplio: Stellplatz direkt am Hafen, Festungen mit vielen Treppen, eine Altstadt im Weihnachtsschmuck und ein Küstenweg, der uns länger bleiben lässt"
 featured_image: "/images/blog/2026-12-nafplio/nafplio-felsentunnel.jpeg"
 tags: ["truck", "travel", "griechenland", "peloponnes", "nafplio", "season-2"]
+countries: ["gr"]
 title: "Peloponnes 🇬🇷 - Nafplio, Festungen und Küstenweg"
 summary: |
     Nach dem Sturm in Korinth wollen wir nur einen kleinen Hüpfer weiter, denn Nafplio wurde uns empfohlen. Wir parken direkt am Hafen, klettern zu Festungen hinauf und bummeln durch eine weihnachtliche Altstadt. Und aus dem kurzen Abstecher werden plötzlich ein paar Tage...

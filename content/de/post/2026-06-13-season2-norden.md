@@ -3,6 +3,7 @@ date: 2026-06-13T2:58:08-04:00
 description: "Season 2 startet Richtung Norden - Podcast-Heimat Eckernförde, ein verlängerter Aufenthalt in Aarhus und ein Stellplatz oben auf der Düne"
 featured_image: "/images/blog/2026-06-season2-norden/vejers-strand-02.jpeg"
 tags: ["truck", "travel", "deutschland", "daenemark", "aarhus", "season-2"]
+countries: ["de", "dk"]
 title: "Season 2 🇩🇪🇩🇰 - los geht es nach Norden"
 summary: |
     Die zweite Staffel beginnt. Wir treffen die Podcast-Kollegen in ihrem natürlichen Lebensraum, bleiben in Aarhus länger als geplant - und holen in Vejers Strand ein Foto nach, das wir in Marokko komplett vergessen hatten...

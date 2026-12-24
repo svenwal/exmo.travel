@@ -2,7 +2,8 @@
 date: 2025-11-25T2:58:08-04:00
 description: "Over the High Atlas into the traffic chaos of Marrakesh - and one last evening together with the group"
 featured_image: "/images/blog/2025-11-atlas-marrakesch/hoher-atlas-und-marrakesch-02.jpeg"
-tags: ["truck", "travel", "morocco", "atlas", "marrakesh"]
+tags: ["truck", "travel", "morocco", "atlas", "marrakesh", "season-1"]
+countries: ["ma"]
 title: "High Atlas and Marrakesh 🇲🇦 - Back into Traffic"
 summary: |
     We leave the wild country south of the Atlas, stand at the pass in cold wind for the first time in days - and in Marrakesh get moved on by the police almost the moment we have parked...

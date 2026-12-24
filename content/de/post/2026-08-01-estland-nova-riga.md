@@ -3,6 +3,7 @@ date: 2026-08-01T2:58:08-04:00
 description: "Honig an der estnischen Nordküste, eine Ostsee zum Hineinspazieren und Riga mit 16 Tonnen an der Grenze zur Sperrzone"
 featured_image: "/images/blog/2026-08-estland-riga/riga-drei-brueder.jpeg"
 tags: ["truck", "travel", "estland", "noeva", "ostsee", "lettland", "riga", "season-2"]
+countries: ["ee", "lv"]
 title: "Estland 🇪🇪 und Lettland 🇱🇻 - von Nõva nach Riga"
 summary: |
     Nach den zwei Hauptstädten zieht es uns erst einmal zurück in die Natur: an die estnische Nordküste und an eine Ostsee, in der man hunderte Meter weit spazieren kann. Kaum sind ein paar ruhige Tage vorbei, stolpern wir schon in die nächste Hauptstadt - und suchen mit dem Mammothon eine Lücke, die es eigentlich gar nicht geben dürfte...

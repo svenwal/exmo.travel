@@ -3,6 +3,7 @@ date: 2026-12-05T2:58:08-04:00
 description: "Auf dem Weg nach Elea Beach: verrostete Loks an einem verlassenen Bahnhof in Myloi und eine Bergstrecke mit unzähligen Kehren und Blick über den Argolischen Golf"
 featured_image: "/images/blog/2026-12-myloi/myloi-dampflok-graffiti.jpeg"
 tags: ["truck", "travel", "griechenland", "peloponnes", "myloi", "lost-places", "season-2"]
+countries: ["gr"]
 title: "Peloponnes 🇬🇷 - Endstation Myloi und viele Kehren"
 summary: |
     Das Wetter an der Westküste soll besser sein, also verlassen wir Nafplio in Richtung Elea Beach, wo Freunde warten. Weit kommen wir zunächst nicht: In Myloi stehen alte Loks zwischen den Bäumen und warten auf einen Zug, der nicht mehr kommt...

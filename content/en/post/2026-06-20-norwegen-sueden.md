@@ -2,7 +2,8 @@
 date: 2026-06-20T2:58:08-04:00
 description: "The crossing to Kristiansand, Mandal as Norway's southernmost town, bunker remains at Nordberg Fort - and a rail bike through pitch-dark tunnels"
 featured_image: "/images/blog/2026-06-norwegen-sueden/flekkefjord-02.jpeg"
-tags: ["truck", "travel", "norway", "mandal", "flekkefjord", "ferry"]
+tags: ["truck", "travel", "norway", "mandal", "flekkefjord", "ferry", "season-2"]
+countries: ["no"]
 title: "Southern Norway 🇳🇴 - Ferry, Fort and Rail Bike"
 summary: |
     After a few lovely days in Denmark we cross to Norway. What follows is the country's southernmost town, a place that forces you to think - and a rail bike ride where giving up is not an option...

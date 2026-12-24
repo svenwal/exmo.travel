@@ -3,6 +3,7 @@ date: 2026-10-12T2:58:08-04:00
 description: "Ancient Messene with a pitch by the city wall, theatre, stadium and five stars, then the middle finger of the Peloponnese: narrow villages, the tower houses of Vatheia and a truck as a photo subject"
 featured_image: "/images/blog/2026-10-messene-vatheia/messene-stadion.jpeg"
 tags: ["truck", "travel", "greece", "peloponnese", "kalamata", "messene", "mani", "vatheia", "season-2"]
+countries: ["gr"]
 title: "Peloponnese 🇬🇷 - Messene and the Towers of Vatheia"
 summary: |
     Two days, two special places: we spend the night all alone next to the ancient city wall of Messene and spend Saturday among theatre, stadium and colonnades. Then it's along narrow roads to the "middle finger" of the Peloponnese and Vatheia, where tourists photograph not just the village but the Mammothon too...

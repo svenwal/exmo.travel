@@ -3,6 +3,7 @@ date: 2026-11-27T2:58:08-04:00
 description: "No stable internet, no customer calls: we leave Turkey behind, spend a night on the beach at Fanari, meet flamingos and a stranded Frenchman and drive through storms and floodwater to Corinth"
 featured_image: "/images/blog/2026-11-rueckreise/fanari-lou-mole.jpeg"
 tags: ["truck", "travel", "greece", "turkey", "fanari", "nea-iraklitsa", "flamingos", "storm", "season-2"]
+countries: ["tr", "gr"]
 title: "Greece 🇬🇷 - Back Ahead of Winter, Flamingos and Floodwater"
 summary: |
     Some decisions you'd rather not have to make, but sometimes there's no other choice: Turkey will have to wait, and we head back to Greece ahead of winter. Along the way there are flamingos, a deserted beach town and storm warnings on our phones, and suddenly Mammothon is driving through floodwater...

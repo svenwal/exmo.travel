@@ -2,7 +2,8 @@
 date: 2025-10-28T2:58:08-04:00
 description: "Ein enges Tal, ein fast leerer Parkplatz am Kloster de la Murta - und eine Wanderung, die anders endet als geplant"
 featured_image: "/images/blog/2025-10-valencia-murta/kloster-de-la-murta-03.jpeg"
-tags: ["truck", "travel", "spanien", "valencia", "wandern"]
+tags: ["truck", "travel", "spanien", "valencia", "wandern", "season-1"]
+countries: ["es"]
 title: "Kloster de la Murta 🇪🇸 - ganz weit hinten im Tal"
 summary: |
     Wir wollen wieder mehr Abgeschiedenheit und fahren dafür ein Tal hinein, das mit jedem Kilometer enger wird. Am Ende steht Mammothon fast allein - und Saskias Rundweg entpuppt sich als deutlich sportlicher als gedacht...

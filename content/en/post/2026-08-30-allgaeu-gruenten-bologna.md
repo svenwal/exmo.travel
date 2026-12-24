@@ -3,6 +3,7 @@ date: 2026-08-30T2:58:08-04:00
 description: "Two weeks in the Allgäu, 100,000 kilometres on the clock, the Grünten at the third attempt and the start of the second half of Season 2 heading for Bologna"
 featured_image: "/images/blog/2026-08-allgaeu-gruenten-bologna/gruenten-gipfel.jpeg"
 tags: ["truck", "travel", "allgaeu", "gruenten", "dachstein", "bologna", "apennines", "italy", "season-2"]
+countries: ["de", "at", "it"]
 title: "Allgäu, Grünten and Bologna 🇩🇪🇦🇹🇮🇹 - the second half begins"
 summary: |
     Two weeks in the Allgäu, an odometer that cracks 100,000 kilometres, and a mountain that this time greets us not with ice and snow but with almost too much sun. Then we get our home back from the Dachstein, and the second half of the season starts towards Bologna, where a lizard and some rather bad roads await us in the Apennines...

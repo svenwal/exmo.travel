@@ -3,6 +3,7 @@ date: 2026-09-25T2:58:08-04:00
 description: "Von Brindisi per Fähre nach Griechenland, eine Nacht zwischen Salinen und Flamingos bei Tourlida, über die Brücke bei Patras und noch einmal aufs Wasser nach Kefalonia, wo wir zwei Wochen in einem richtigen Haus wohnen"
 featured_image: "/images/blog/2026-09-griechenland-kefalonia/patras-rio-antirrio-bruecke.jpeg"
 tags: ["truck", "travel", "griechenland", "igoumenitsa", "tourlida", "patras", "kefalonia", "sami", "season-2"]
+countries: ["gr"]
 title: "Griechenland 🇬🇷 - Fähre, Salinen und Kefalonia"
 summary: |
     Goodbye Italien, hallo Griechenland: Wir fahren mit dem Mammothon auf ein schwimmendes Parkhaus, treffen dort die Vorbesitzer, kommen mitten in der Nacht an und finden einen Stellplatz, auf dem wir fast im Meer parken. Dazu gibt es das erste echte griechische Essen, eine imposante Brücke, noch eine Fähre und ein Ferienhaus mit mehreren Stockwerken, an die wir uns erst gewöhnen müssen...

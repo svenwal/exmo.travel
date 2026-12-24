@@ -2,7 +2,8 @@
 date: 2025-08-28T2:58:08-04:00
 description: "Wir fahren in den Niederlanden immer weiter nach Norden, bis es nicht mehr weitergeht."
 featured_image: "/images/blog/2025-08-netherlands/vogelerkundung.jpeg"
-tags: ["truck", "travel", "netherlands"]
+tags: ["truck", "travel", "netherlands", "season-1"]
+countries: ["nl"]
 title: "Niederlande nordwärts 🇳🇱"
 summary: |
    Vom IKEA der Camper quer durch zwei "Meere" und über einen Jachthafen bis in die Dünen.

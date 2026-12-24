@@ -3,6 +3,7 @@ date: 2026-08-06T2:58:08-04:00
 description: "Störche in Masuren, einmal quer durch Polen und Homeoffice mit Blick auf die Bastei in der Sächsischen Schweiz"
 featured_image: "/images/blog/2026-08-polen-saechsische-schweiz/bastei-bruecke-01.jpeg"
 tags: ["truck", "travel", "polen", "masuren", "ukta", "saechsische-schweiz", "bastei", "season-2"]
+countries: ["pl", "de"]
 title: "Polen 🇵🇱 und Sächsische Schweiz 🇩🇪 - Störche und Felsen"
 summary: |
     Durch den Suwałki-Korridor geht es nach Polen, wo die Störche in Masuren fest zum Inventar gehören. Ein paar hundert Kilometer später stehen wir schon wieder in Deutschland, zwischen Felsen und Leitern - und Sven arbeitet mit dem schönsten Büroblick der Reise, aber leider ohne Zeit für die Aussicht...

@@ -2,7 +2,8 @@
 date: 2026-03-21T2:58:08-04:00
 description: "Two stops on the Mediterranean, a pitch behind the dyke on the Rhône - and a medieval village with absolute quiet"
 featured_image: "/images/blog/2026-03-suedfrankreich-rhone/aubignas-02.jpeg"
-tags: ["truck", "travel", "france", "rhone", "occitanie", "hiking"]
+tags: ["truck", "travel", "france", "rhone", "occitanie", "hiking", "season-1"]
+countries: ["fr"]
 title: "Southern France and the Rhône 🇫🇷 - Back on the Mediterranean"
 summary: |
     We are back in France, treat ourselves to an ice cream at a beach bar and then head up the Rhône. Saskia finishes an ordinary working day with 32.5 kilometres on the watch - and in Aubignas we find a spot you could not plan for...

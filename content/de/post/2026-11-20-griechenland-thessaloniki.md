@@ -3,6 +3,7 @@ date: 2026-11-20T2:58:08-04:00
 description: "Eine Woche auf einem Bauernhof bei Thessaloniki mit Olivenbäumen, Ziegen und sehr viel Essen, ein Stadtrundgang vom Weißen Turm bis auf den Hügel und ein Flug, der ohne Uber beinahe ausfällt"
 featured_image: "/images/blog/2026-11-thessaloniki/bauernhof-olivenhain.jpeg"
 tags: ["truck", "travel", "griechenland", "thessaloniki", "bauernhof", "season-2"]
+countries: ["gr"]
 title: "Thessaloniki 🇬🇷 - Olivenbäume, Ziegen und eine Stadt zu Fuß"
 summary: |
     Wir parken das Mammothon zwischen Olivenbäumen, werden von einer Bauernfamilie mehrfach rundum satt gemacht und laufen einmal quer durch Thessaloniki. Nur der Weg zum Flughafen wird zum Problem, weil kein Uber-Fahrer zu uns auf die Farm will...

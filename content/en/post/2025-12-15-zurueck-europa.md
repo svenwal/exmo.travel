@@ -2,7 +2,8 @@
 date: 2025-12-15T2:58:08-04:00
 description: "A gate with a hole in it, half-charged batteries, 30 hours of delay - and a gearbox that quits on the ferry ramp of all places"
 featured_image: "/images/blog/2025-12-zurueck-europa/tanger-med-02.jpeg"
-tags: ["truck", "travel", "morocco", "ferry", "breakdown"]
+tags: ["truck", "travel", "morocco", "ferry", "breakdown", "season-1"]
+countries: ["ma"]
 title: "Back to Europe 🇲🇦 - A Run of Bad Luck"
 summary: |
     Leaving Morocco is hard enough on its own - and then a small series of mishaps begins, peaking on the ramp up to the ferry of all places...

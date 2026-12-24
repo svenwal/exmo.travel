@@ -3,6 +3,7 @@ date: 2026-09-16T2:58:08-04:00
 description: "Drei Wochen Italien: eine Woche Weingut-Idylle bei Certaldo in der Toskana, Ostia Antica vor den Toren Roms mit Lou im Rucksack und ein Gewitter, das Sven in Dublin verpasst, und schließlich quer durch das Land nach Apulien zu den Olivenbäumen und der Weißen Stadt Ostuni"
 featured_image: "/images/blog/2026-09-italien-toskana-ostia-ostuni/ostuni-weisse-stadt.jpeg"
 tags: ["truck", "travel", "italien", "toskana", "certaldo", "ostia-antica", "rom", "apulien", "ostuni", "season-2"]
+countries: ["it"]
 title: "Italien 🇮🇹 - Toskana, Ostia Antica und die Weiße Stadt"
 summary: |
     Drei Wochen Italien am Stück: Eine Woche Toskana auf einem Weingut mit sehr engem Tor, ein Besuch in den Ruinen von Ostia Antica mit Lou im Rucksack, während Sven zwischendurch das irische Wetter besucht, und eine Fahrt quer durch das Land bis nach Apulien. Dort wartet ein Olivenhof, ein Flug nach Zürich und eine Stadt, die wir gar nicht auf dem Zettel hatten, und die uns trotzdem umhaut...

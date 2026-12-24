@@ -3,6 +3,7 @@ date: 2026-05-30T2:58:08-04:00
 description: "One year of Mammothon, the Highline 179 together this time, a few days in London - and a home holiday with nostalgic stops"
 featured_image: "/images/blog/2026-05-london-heimaturlaub/london-02.jpeg"
 tags: ["truck", "travel", "germany", "london", "highline-179", "season-1"]
+countries: ["at", "de", "gb"]
 title: "One Year of Mammothon 🇩🇪🇬🇧 - Home Holiday and London"
 summary: |
     The first season of our new life is complete. On the way back we cross a suspension bridge I ducked out of last time we were here - and to round it off we treat ourselves to a few days in London...

@@ -3,6 +3,7 @@ date: 2026-08-01T2:58:08-04:00
 description: "Honey on the Estonian north coast, a Baltic Sea you can walk into and Riga with 16 tonnes right on the edge of the restricted zone"
 featured_image: "/images/blog/2026-08-estland-riga/riga-drei-brueder.jpeg"
 tags: ["truck", "travel", "estonia", "noeva", "baltic-sea", "latvia", "riga", "season-2"]
+countries: ["ee", "lv"]
 title: "Estonia 🇪🇪 and Latvia 🇱🇻 - from Nõva to Riga"
 summary: |
     After the two capitals we first head back into nature: to the Estonian north coast and a Baltic Sea in which you can stroll for hundreds of metres. No sooner are a few quiet days over than we stumble into the next capital - and look for a gap with Mammothon that should not really exist...

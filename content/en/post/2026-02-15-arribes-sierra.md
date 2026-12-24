@@ -2,7 +2,8 @@
 date: 2026-02-15T2:58:08-04:00
 description: "Griffon vultures over the Arribes del Duero, reversing through a narrow village and a beautiful old mountain town in the Sierra de Francia"
 featured_image: "/images/blog/2026-02-arribes-sierra/la-alberca-02.jpeg"
-tags: ["truck", "travel", "spain", "arribes", "sierra-de-francia", "hiking"]
+tags: ["truck", "travel", "spain", "arribes", "sierra-de-francia", "hiking", "season-1"]
+countries: ["es"]
 title: "Arribes and Sierra de Francia 🇪🇸 - Vultures, Rain and La Alberca"
 summary: |
     The weather is still not on our side, but right on cue at the end of the working day it clears for two hours. Later we have to reverse through a narrow village - and then end up in a place we had not expected at all...

@@ -3,6 +3,7 @@ date: 2026-10-19T2:58:08-04:00
 description: "Ancient Olympia without the dog, a lonely plateau near Goura, off-roading around Kyllini with snow and Hermes Cave, and a pitch among wild horses that we almost didn't reach"
 featured_image: "/images/blog/2026-10-olympia-kyllini/kyllini-mammothon-schnee.jpeg"
 tags: ["truck", "travel", "greece", "peloponnese", "olympia", "kyllini", "offroad", "wild-horses", "season-2"]
+countries: ["gr"]
 title: "Peloponnese 🇬🇷 - Olympia, Kyllini and Wild Horses"
 summary: |
     Ancient Olympia is for humans only, so we take turns going in. Then it's through the mountains to a plateau and on along a washed-out track around Kyllini, past snow and a cave. And then comes the spot where Sven... but see for yourself.

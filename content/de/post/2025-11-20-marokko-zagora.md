@@ -2,7 +2,8 @@
 date: 2025-11-20T2:58:08-04:00
 description: "Eine Kühlmittelspur auf der Piste, Bazar in Zagora, hinunter in den Krater - und ein gemeinsames Abendessen in der Wüste"
 featured_image: "/images/blog/2025-11-marokko-zagora/ktaoua-02.jpeg"
-tags: ["truck", "travel", "marokko", "zagora", "offroad", "krater"]
+tags: ["truck", "travel", "marokko", "zagora", "offroad", "krater", "season-1"]
+countries: ["ma"]
 title: "Zagora und der Krater 🇲🇦 - kurz zurück in die Zivilisation"
 summary: |
     Wir fahren los, um Wasser zu tanken, und stehen nach wenigen Kilometern bei einer spontanen Reparatur mitten im Nirgendwo. Danach geht es über den Kraterrand hinunter ins Innere - und abends stellen alle ihre Tische zusammen...

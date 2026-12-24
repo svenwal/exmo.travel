@@ -2,7 +2,8 @@
 date: 2026-06-20T2:58:08-04:00
 description: "Überfahrt nach Kristiansand, Mandal als südlichste Stadt Norwegens, Bunkerreste am Nordberg Fort - und eine Draisinenfahrt durch stockdunkle Tunnel"
 featured_image: "/images/blog/2026-06-norwegen-sueden/flekkefjord-02.jpeg"
-tags: ["truck", "travel", "norwegen", "mandal", "flekkefjord", "faehre"]
+tags: ["truck", "travel", "norwegen", "mandal", "flekkefjord", "faehre", "season-2"]
+countries: ["no"]
 title: "Südnorwegen 🇳🇴 - Fähre, Fort und Draisine"
 summary: |
     Nach ein paar schönen Tagen in Dänemark setzen wir über nach Norwegen. Es folgen die südlichste Stadt des Landes, ein Ort, der zum Nachdenken zwingt - und eine Draisinenfahrt, bei der Aufgeben keine Option ist...

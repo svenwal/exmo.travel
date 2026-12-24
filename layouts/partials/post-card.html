@@ -1,0 +1,29 @@
+{{/* Card for the blog overviews. All cards have the same height: title, teaser and caption have a fixed
+     number of lines and the picture sits in a fixed frame. Text, picture and caption come from the summary. */}}
+{{- $html := printf "%s" .Summary }}
+{{- $src := "" }}
+{{- $alt := "" }}
+{{- $teaser := $html }}
+{{- $caption := "" }}
+{{- with findRE `<img[^>]*>` $html 1 }}
+  {{- $tag := index . 0 }}
+  {{- with findRESubmatch `src="([^"]*)"` $tag 1 }}{{ $src = index . 0 1 }}{{ end }}
+  {{- with findRESubmatch `alt="([^"]*)"` $tag 1 }}{{ $alt = index . 0 1 | htmlUnescape }}{{ end }}
+  {{- $parts := split $html $tag }}
+  {{- $teaser = index $parts 0 }}
+  {{- with findRE `(?s)^.*?</p>` (index $parts 1) 1 }}{{ $caption = index . 0 | plainify | htmlUnescape }}{{ end }}
+{{- end }}
+{{- if not $src }}{{ $src = .Params.featured_image }}{{ end }}
+<article class="post-card">
+  <time class="post-card-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format (default "January 2, 2006" .Site.Params.date_format) }}</time>
+  <h2 class="post-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  <p class="post-card-teaser">{{ $teaser | plainify | htmlUnescape | strings.TrimSpace }}</p>
+  <a class="post-card-picture" href="{{ .RelPermalink }}" tabindex="-1">
+    {{- with $src }}
+    <span class="post-card-backdrop" style="background-image: url('{{ . }}')"></span>
+    <img src="{{ . }}" alt="{{ $alt }}" loading="lazy">
+    {{- end }}
+  </a>
+  <p class="post-card-caption">{{ $caption | strings.TrimSpace }}</p>
+  <a class="post-card-more" href="{{ .RelPermalink }}">{{ .Param "read_more_copy" | default (i18n "readMore") }}</a>
+</article>

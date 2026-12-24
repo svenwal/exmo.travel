@@ -2,7 +2,8 @@
 date: 2025-09-20T2:58:08-04:00
 description: "We breathe history along the Maginot Line and drive through the Black Forest toward the Allgäu"
 featured_image: "/images/blog/2025-09-maginot-schwarzwald/maginot-bunker-mit-mammothon.jpeg"
-tags: ["truck", "travel", "france", "black forest", "maginot", "fail"]
+tags: ["truck", "travel", "france", "black forest", "maginot", "fail", "season-1"]
+countries: ["fr", "de"]
 title: "Maginot Line 🇫🇷 and Black Forest"
 summary: |
     We drive through France, stop at the flooding system of the [Maginot Line](https://en.wikipedia.org/wiki/Maginot_Line), visit a [fortress](https://en.wikipedia.org/wiki/Ouvrage_de_Schoenenbourg), squeeze through a narrow road in the Black Forest, visit Sigmaringen, and Sven presses the wrong button...

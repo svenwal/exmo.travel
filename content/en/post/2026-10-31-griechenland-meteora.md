@@ -3,6 +3,7 @@ date: 2026-10-31T2:58:08-04:00
 description: "After a few days at a bad campsite near Athens, we head north to the Meteora monasteries, perched on huge rock towers above Kalambaka"
 featured_image: "/images/blog/2026-10-meteora/meteora-varlaam-nah.jpeg"
 tags: ["truck", "travel", "greece", "thessaly", "meteora", "monastery", "season-2"]
+countries: ["gr"]
 title: "Thessaly 🇬🇷 - The Monasteries of Meteora"
 summary: |
     After Athens we head north again, to one of the most famous places in Greece: Meteora. Monasteries on huge rock towers, in places where you might consider climbing, but certainly wouldn't build a house. Let alone an entire monastery...

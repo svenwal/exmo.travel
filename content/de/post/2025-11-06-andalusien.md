@@ -2,7 +2,8 @@
 date: 2025-11-06T2:58:08-04:00
 description: "Stundenlang durch Olivenplantagen, eine sehr steile Auffahrt bei Álora, der Caminito del Rey - und ein ungeplanter Werkstattbesuch"
 featured_image: "/images/blog/2025-11-andalusien/alora-02.jpeg"
-tags: ["truck", "travel", "spanien", "andalusien", "malaga", "wandern"]
+tags: ["truck", "travel", "spanien", "andalusien", "malaga", "wandern", "season-1"]
+countries: ["es"]
 title: "Andalusien 🇪🇸 - Oliven, Caminito del Rey und ein neuer Kompressor"
 summary: |
     Wir fahren stundenlang durch die größte Olivenmonokultur der Welt, quälen Mammothon über eine Auffahrt mit über 20 Prozent Steigung, wandern auf den Caminito del Rey - und bleiben deutlich länger bei MAN, als geplant war...

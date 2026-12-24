@@ -2,7 +2,8 @@
 date: 2026-04-24T2:58:08-04:00
 description: "50 Kilometer Mammutmarsch in Wien, der Nasenweg bei Kilometer 25 - und zwei Wochen ohne Mammothon, während es in der Werkstatt steht"
 featured_image: "/images/blog/2026-04-wien-schladming/wien-02.jpeg"
-tags: ["truck", "travel", "oesterreich", "wien", "schladming", "mammutmarsch"]
+tags: ["truck", "travel", "oesterreich", "wien", "schladming", "mammutmarsch", "season-1"]
+countries: ["at"]
 title: "Wien und Schladming 🇦🇹 - 50 Kilometer und eine Werkstatt"
 summary: |
     Nach den 30 Kilometern in Madrid gehen wir auf das nächste Level und wagen uns an die 50. Bei Kilometer 25 wartet der Nasenweg - und danach steht Mammothon zwei Wochen in der Werkstatt...

@@ -2,7 +2,8 @@
 date: 2026-04-07T2:58:08-04:00
 description: "Over the Hochtannberg Pass into a deeply snowed-in Lech valley, a visit from our daughter - and a farm where the talk turns to trucks"
 featured_image: "/images/blog/2026-04-zurueck-oesterreich/lechtal-02.jpeg"
-tags: ["truck", "travel", "austria", "lechtal", "inzell", "snow"]
+tags: ["truck", "travel", "austria", "lechtal", "inzell", "snow", "season-1"]
+countries: ["at"]
 title: "Back to Austria 🇦🇹 - Snow in the Lech Valley"
 summary: |
     I pick a campsite in the Lech valley and once again do not look too closely at the route. The snow gets deeper and deeper, skiers are everywhere - and then we get a visit from the Allgäu...

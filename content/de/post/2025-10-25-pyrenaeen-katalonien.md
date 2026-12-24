@@ -2,7 +2,8 @@
 date: 2025-10-25T2:58:08-04:00
 description: "Waschstraße bei Lleida, ein verbogenes Solarpanel in der Halbwüste der Monegros und Flamingos im Ebrodelta"
 featured_image: "/images/blog/2025-10-pyrenaeen-katalonien/ebro-delta-02.jpeg"
-tags: ["truck", "travel", "spanien", "katalonien", "monegros", "ebro"]
+tags: ["truck", "travel", "spanien", "katalonien", "monegros", "ebro", "season-1"]
+countries: ["es"]
 title: "Spanien 🇪🇸 - von der Waschstraße in die Halbwüste"
 summary: |
     Mammothon bekommt erstmal eine Dusche, dann fahren wir mitten durch einen Sturm in die Monegros - und stellen beim Blick aufs Dach fest, dass der Wind dort oben ganze Arbeit geleistet hat...

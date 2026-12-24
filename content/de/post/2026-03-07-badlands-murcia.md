@@ -2,7 +2,8 @@
 date: 2026-03-07T2:58:08-04:00
 description: "Höhlen und Hochebene in den Badlands bei Marchal, eine defekte Alarmanlage - und ein Aussichtspunkt, vor dem Schilder warnen"
 featured_image: "/images/blog/2026-03-badlands-murcia/alhama-de-murcia-02.jpeg"
-tags: ["truck", "travel", "spanien", "badlands", "murcia", "offroad"]
+tags: ["truck", "travel", "spanien", "badlands", "murcia", "offroad", "season-1"]
+countries: ["es"]
 title: "Badlands 🇪🇸 - Marchal, Murcia und eine lange Nacht"
 summary: |
     Die Landschaft bei Marchal ist etwas ganz Besonderes - die Nacht dort dank einer defekten Fabrikalarmanlage leider auch. Danach fahren wir auf einen Aussichtspunkt, vor dem gleich mehrere Schilder warnen...

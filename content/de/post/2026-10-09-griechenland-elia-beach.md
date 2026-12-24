@@ -3,6 +3,7 @@ date: 2026-10-09T2:58:08-04:00
 description: "Ein Geräusch am Riemen, eine zweite Lichtmaschine mit gebrochener Halterung, eine Arbeitswoche am Elia Beach mit Schlange, Pferden und Frühstückswagen und ein Paket, das zwei Tage zu früh kommt"
 featured_image: "/images/blog/2026-10-elia-beach/elia-reiter-sonnenuntergang.jpeg"
 tags: ["truck", "travel", "griechenland", "peloponnes", "elia-beach", "kastro", "lichtmaschine", "workation", "season-2"]
+countries: ["gr"]
 title: "Elia Beach 🇬🇷 - Büro am Meer und eine kaputte Lichtmaschine"
 summary: |
     Auf der Fahrt von der Fähre macht der Riemen merkwürdige Geräusche, und die Diagnose gefällt uns nicht: Die Halterung der zweiten Lichtmaschine ist gebrochen. Während die Ersatzteile aus Deutschland unterwegs sind, verlegen wir unser Büro an den Elia Beach, überzeugen vorher noch eine Schlange, dass ein Reifenprofil kein gutes Versteck ist, und bekommen jeden Morgen den Frühstückswagen vorbeigeschickt...

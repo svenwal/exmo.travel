@@ -2,7 +2,8 @@
 date: 2025-08-17T2:58:08-04:00
 description: "We cross Germany once from the southeast to the northwest"
 featured_image: "/images/blog/2025-08-germany/Schnaittach-Eingang-Festung.jpeg"
-tags: ["truck", "travel", "germany"]
+tags: ["truck", "travel", "germany", "season-1"]
+countries: ["de"]
 title: "Across Germany 🇩🇪"
 summary: |
    After completing all our scheduled appointments in Austria (sounds way too much like work – but in between we really enjoyed the mountains), our next destination is the [Netherlands](https://en.wikipedia.org/wiki/Netherlands). Looking at the map, this means we get to cross all of Germany.

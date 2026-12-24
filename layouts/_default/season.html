@@ -1,0 +1,29 @@
+{{/* Blog of a single season. Newest first is the tags/season-N page itself; "oldest first" is a
+     second page (post/season-N-aelteste-zuerst), so that the order holds across all pages of the pagination. */}}
+{{ define "main" }}
+  {{- $term := . }}
+  {{- $oldestFirst := false }}
+  {{- with .Params.season }}
+    {{- $term = site.GetPage (printf "/tags/%s" .) }}
+    {{- $oldestFirst = true }}
+  {{- end }}
+  {{- $pages := $term.Pages.ByDate.Reverse }}
+  {{- if $oldestFirst }}{{ $pages = $term.Pages.ByDate }}{{ end }}
+  {{- $paginator := .Paginate $pages }}
+  <article class="blog-overview pa3 pa4-ns nested-copy-line-height">
+    {{ partial "season-nav.html" (dict "page" $term "all" true) }}
+    <p class="season-sort sans-serif">
+      {{- if $oldestFirst }}
+      <a href="{{ $term.RelPermalink }}">&#8645; {{ i18n "newestFirst" }}</a>
+      {{- else }}
+      <a href="{{ (site.GetPage (printf "/post/%s-aelteste-zuerst" (path.Base $term.RelPermalink))).RelPermalink }}">&#8645; {{ i18n "oldestFirst" }}</a>
+      {{- end }}
+    </p>
+    <section class="post-grid">
+      {{- range $paginator.Pages }}
+        {{- partial "post-card.html" . }}
+      {{- end }}
+    </section>
+    {{ partial "pagination-flags.html" . }}
+  </article>
+{{ end }}

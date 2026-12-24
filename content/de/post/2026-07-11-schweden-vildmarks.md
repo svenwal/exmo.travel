@@ -3,6 +3,7 @@ date: 2026-07-11T2:58:08-04:00
 description: "Hallo Schweden - der Vildmarksvägen hinauf aufs Hochplateau und ein Wasserfall mit beeindruckendem Canyon"
 featured_image: "/images/blog/2026-07-schweden-vildmarks/vildmarksvaegen-02.jpeg"
 tags: ["truck", "travel", "schweden", "vildmarksvaegen", "wasserfall", "season-2"]
+countries: ["se"]
 title: "Schweden 🇸🇪 - der Vildmarksvägen"
 summary: |
     In Steinkjer stand die Entscheidung an: Norden, Westen oder Osten. Inzwischen haben wir alle drei abgearbeitet - und überqueren nun die Grenze nach Schweden, zur berühmten Panoramastraße durch die Wildnis...

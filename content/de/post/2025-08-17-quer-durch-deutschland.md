@@ -2,7 +2,8 @@
 date: 2025-08-17T2:58:08-04:00
 description: "Wir queren einmal Deutschland vom Südosten in den Nordwesten"
 featured_image: "/images/blog/2025-08-germany/Schnaittach-Eingang-Festung.jpeg"
-tags: ["truck", "travel", "germany"]
+tags: ["truck", "travel", "germany", "season-1"]
+countries: ["de"]
 title: "Quer durch Deutschland 🇩🇪"
 summary: |
    Nachdem wir nun alle geplanten Termine in Österreich absolviert haben (klingt irgendwie viel zu viel nach Arbeit - dazwischen viel die Berge genossen) ist unser nächstes Ziel die Niederlande. Wenn man nun auf die Karte schaut heißt das, dass man einmal Deutschland komplett durchqueren darf.

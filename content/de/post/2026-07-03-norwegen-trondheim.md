@@ -2,7 +2,8 @@
 date: 2026-07-03T2:58:08-04:00
 description: "Über 3.000 Stufen bei Midsund, die Atlantic Ocean Road - und endlich einmal in Trondheim anhalten statt vorbeifahren"
 featured_image: "/images/blog/2026-07-norwegen-trondheim/nordlandet-02.jpeg"
-tags: ["truck", "travel", "norwegen", "trondheim", "midsund", "wandern"]
+tags: ["truck", "travel", "norwegen", "trondheim", "midsund", "wandern", "season-2"]
+countries: ["no"]
 title: "Midsund, Atlantic Road und Trondheim 🇳🇴"
 summary: |
     Wie groß die Treppe wirklich ist, wurde mir vorher wohlweislich verschwiegen. Danach fahren wir eine der bekanntesten Küstenstraßen Europas - und halten endlich einmal in einer Stadt, an der wir bisher immer nur vorbeigefahren sind...

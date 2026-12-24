@@ -2,7 +2,8 @@
 date: 2025-11-13T2:58:08-04:00
 description: "A flat tyre on the first track, the bazaar in Erfoud - and from here on it is tracks only"
 featured_image: "/images/blog/2025-11-marokko-ankunft/er-rissani-02.jpeg"
-tags: ["truck", "travel", "morocco", "offroad", "desert", "erfoud"]
+tags: ["truck", "travel", "morocco", "offroad", "desert", "erfoud", "season-1"]
+countries: ["ma"]
 title: "Morocco 🇲🇦 - Flat Tyres, Bazaars and Off the Road"
 summary: |
     We turn onto the first track and pick up a flat within metres, stock up at the bazaar in Erfoud because after that there is nothing for days - and practise driving to within five centimetres...

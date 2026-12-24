@@ -2,7 +2,8 @@
 date: 2025-09-15T2:58:08-04:00
 description: "Wir treffen uns mit Krugianern, nachdem wir Aachen erkundet haben"
 featured_image: "/images/blog/2025-09-aachen-luxemburg/cover-luxemburg.jpeg"
-tags: ["truck", "travel", "luxemburg", "aachen", "expeditionsmobile"]
+tags: ["truck", "travel", "luxemburg", "aachen", "expeditionsmobile", "season-1"]
+countries: ["de", "be", "lu"]
 title: "Alles voll mit Expeditionsmobilen hier 🇱🇺"
 summary: |
     Wir machen einen Schlenker über Aachen, reisen dann über Belgien nach Luxemburg und treffen uns mit vielen anderen Krugianern

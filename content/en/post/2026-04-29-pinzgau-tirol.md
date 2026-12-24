@@ -2,7 +2,8 @@
 date: 2026-04-29T2:58:08-04:00
 description: "Finally on the road again - three big hikes in the Pinzgau, the Krimml Waterfalls and a last pitch in Tyrol"
 featured_image: "/images/blog/2026-04-pinzgau-tirol/wald-im-pinzgau-02.jpeg"
-tags: ["truck", "travel", "austria", "pinzgau", "tyrol", "hiking"]
+tags: ["truck", "travel", "austria", "pinzgau", "tyrol", "hiking", "season-1"]
+countries: ["at"]
 title: "Pinzgau and Tyrol 🇦🇹 - Finally on the Road Again"
 summary: |
     After two weeks in the workshop we are finally back on the road. In the Pinzgau we take on three big hikes straight away - and over the Gerlos Pass we reach our last pitch in Austria...

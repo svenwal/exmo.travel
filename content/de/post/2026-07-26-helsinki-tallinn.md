@@ -3,6 +3,7 @@ date: 2026-07-26T2:58:08-04:00
 description: "Ein Regentag in Helsinki, eine Fährfahrt über die Ostsee und eine erstaunlich leere Altstadt in Tallinn"
 featured_image: "/images/blog/2026-07-helsinki-tallinn/tallinn-virutor.jpeg"
 tags: ["truck", "travel", "finnland", "helsinki", "estland", "tallinn", "season-2"]
+countries: ["fi", "ee"]
 title: "Helsinki 🇫🇮 und Tallinn 🇪🇪 - einmal über die Ostsee"
 summary: |
     Nach Wochen voller einsamer Plätze landen wir auf einem Stadtcampingplatz, spannen den Regenschirm auf und rollen mit der Fähre in das nächste Land. Dort wartet eine Altstadt, die erstaunlich leer ist - und Lou lernt, dass eine Transporttasche auch ihre guten Seiten hat...

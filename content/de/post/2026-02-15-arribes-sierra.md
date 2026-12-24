@@ -2,7 +2,8 @@
 date: 2026-02-15T2:58:08-04:00
 description: "Gänsegeier über den Arribes del Duero, rückwärts durch ein enges Dorf und ein wunderschönes altes Bergdorf in der Sierra de Francia"
 featured_image: "/images/blog/2026-02-arribes-sierra/la-alberca-02.jpeg"
-tags: ["truck", "travel", "spanien", "arribes", "sierra-de-francia", "wandern"]
+tags: ["truck", "travel", "spanien", "arribes", "sierra-de-francia", "wandern", "season-1"]
+countries: ["es"]
 title: "Arribes und Sierra de Francia 🇪🇸 - Geier, Regen und La Alberca"
 summary: |
     Das Wetter meint es weiter nicht gut mit uns, aber pünktlich zum Feierabend reißt es für zwei Stunden auf. Später müssen wir rückwärts durch ein enges Dorf - und landen dann in einem Ort, mit dem wir überhaupt nicht gerechnet hatten...

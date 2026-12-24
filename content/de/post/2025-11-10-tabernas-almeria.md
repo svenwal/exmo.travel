@@ -2,7 +2,8 @@
 date: 2025-11-10T2:58:08-04:00
 description: "Durch das Hollywood Europas in der Wüste von Tabernas, dann Treffen mit acht anderen Trucks in Almería - und ab auf die Fähre"
 featured_image: "/images/blog/2025-11-tabernas-almeria/tabernas-02.jpeg"
-tags: ["truck", "travel", "spanien", "tabernas", "marokko", "faehre"]
+tags: ["truck", "travel", "spanien", "tabernas", "marokko", "faehre", "season-1"]
+countries: ["es"]
 title: "Tabernas und Almería 🇪🇸 - letzter Tag in Europa"
 summary: |
     Wir wandern durch Canyons, in denen halbe Filmklassiker gedreht wurden, treffen im Hafen von Almería auf acht weitere Trucks - und stehen am nächsten Morgen zum ersten Mal auf marokkanischem Boden...

@@ -2,7 +2,8 @@
 date: 2026-03-21T2:58:08-04:00
 description: "Zwei Stopps am Mittelmeer, ein Stellplatz hinter dem Deich an der Rhône - und ein mittelalterliches Dorf mit absoluter Ruhe"
 featured_image: "/images/blog/2026-03-suedfrankreich-rhone/aubignas-02.jpeg"
-tags: ["truck", "travel", "frankreich", "rhone", "okzitanien", "wandern"]
+tags: ["truck", "travel", "frankreich", "rhone", "okzitanien", "wandern", "season-1"]
+countries: ["fr"]
 title: "Südfrankreich und die Rhône 🇫🇷 - zurück am Mittelmeer"
 summary: |
     Wir sind zurück in Frankreich, gönnen uns ein Eis an der Strandbar und fahren dann die Rhône hinauf. Saskia hat am Ende eines Arbeitstages 32,5 Kilometer auf der Uhr - und in Aubignas finden wir einen Platz, den man so nicht plant...

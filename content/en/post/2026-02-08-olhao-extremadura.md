@@ -2,7 +2,8 @@
 date: 2026-02-08T2:58:08-04:00
 description: "A pitch in the furthest corner, a boat trip in the Ria Formosa, fleeing the weather northwards - and Salamanca"
 featured_image: "/images/blog/2026-02-olhao-extremadura/salamanca-02.jpeg"
-tags: ["truck", "travel", "portugal", "spain", "salamanca", "extremadura"]
+tags: ["truck", "travel", "portugal", "spain", "salamanca", "extremadura", "season-1"]
+countries: ["pt", "es"]
 title: "Olhão and Extremadura 🇵🇹🇪🇸 - Escaping the Weather"
 summary: |
     We stay in the Faro region once more, take a boat trip through the Ria Formosa - and then bury our planned route entirely, because the weather on the Iberian peninsula simply will not settle...

@@ -2,7 +2,8 @@
 date: 2025-09-09T2:58:08-04:00
 description: "We meet a colleague in Oosterbeek and stumble right into the event of the year in this small town"
 featured_image: "/images/blog/2025-09-oosterbeek/Cover_Marsch.jpeg"
-tags: ["truck", "travel", "netherlands", "oosterbeek", "march", "history"]
+tags: ["truck", "travel", "netherlands", "oosterbeek", "march", "history", "season-1"]
+countries: ["nl"]
 title: "Oosterbeek and the Long March"
 summary: |
     We stop in Oosterbeek, I catch a cold in Windsor, and we hike 25km on the Airborne Wandeltocht

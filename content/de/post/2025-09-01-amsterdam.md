@@ -2,7 +2,8 @@
 date: 2025-09-01T2:58:08-04:00
 description: "Ein Besuch in Amsterdam, eine Wanderung im Nationalpark De Biesbosch und neue Reifen bei Rotterdam"
 featured_image: "/images/blog/2025-09-amsterdam/Amsterdam_Central_Station.jpeg"
-tags: ["truck", "travel", "netherlands", "tech", "parts", "amsterdam", "city"]
+tags: ["truck", "travel", "netherlands", "tech", "parts", "amsterdam", "city", "season-1"]
+countries: ["nl"]
 title: "Amsterdam, De Biesbosch und neue Reifen"
 summary: |
   Nach all der schönen, ruhigen Natur ist nun Kontrastprogramm - es geht nach Amsterdam in die Großstadt.

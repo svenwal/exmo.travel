@@ -2,7 +2,8 @@
 date: 2025-09-20T2:58:08-04:00
 description: "Wir atmen Geschichte an der Maginot-Linie und fahren durch den Schwarzwald Richung Allgäu"
 featured_image: "/images/blog/2025-09-maginot-schwarzwald/maginot-bunker-mit-mammothon.jpeg"
-tags: ["truck", "travel", "frankreich", "schwarzwald", "maginot", "fail"]
+tags: ["truck", "travel", "frankreich", "schwarzwald", "maginot", "fail", "season-1"]
+countries: ["fr", "de"]
 title: "Maginot Linie 🇫🇷 und Schwarzwald"
 summary: |
     Wir fahren durch Frankreich, halten am Überflutungssysstem der [Maginot-Linie](https://de.wikipedia.org/wiki/Maginot-Linie), besichtigen eine [Festung](https://de.wikipedia.org/wiki/Ouvrage_de_Schoenenbourg), qutschen uns im Schwarzwald durch eine enge Straße, besuchen Sigmaringen und Sven drückt den falschen Knopf...

@@ -2,7 +2,8 @@
 date: 2025-10-18T2:58:08-04:00
 description: "Vom Naturpark Brenne über die Volcans d'Auvergne, l'Aubrac und die Gorges du Tarn bis nach Carcassonne"
 featured_image: "/images/blog/2025-10-frankreich-sued/carcassonne-01.jpeg"
-tags: ["truck", "travel", "frankreich", "auvergne", "carcassonne", "offroad"]
+tags: ["truck", "travel", "frankreich", "auvergne", "carcassonne", "offroad", "season-1"]
+countries: ["fr"]
 title: "Quer durch Südfrankreich 🇫🇷 - von Brenne nach Carcassonne"
 summary: |
     Wir tauschen den Pariser Trubel gegen sehr viel Ruhe, lassen uns von einem Einheimischen vor einer "engen" Straße warnen, verlegen den Stellplatz per WhatsApp, überqueren die höchste Brücke Europas - und landen zum Schluss in einer Stadt, die wir bisher nur als Brettspiel kannten...

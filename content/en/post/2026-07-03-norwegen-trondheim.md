@@ -2,7 +2,8 @@
 date: 2026-07-03T2:58:08-04:00
 description: "Over 3,000 steps at Midsund, the Atlantic Ocean Road - and finally stopping in Trondheim instead of driving past"
 featured_image: "/images/blog/2026-07-norwegen-trondheim/nordlandet-02.jpeg"
-tags: ["truck", "travel", "norway", "trondheim", "midsund", "hiking"]
+tags: ["truck", "travel", "norway", "trondheim", "midsund", "hiking", "season-2"]
+countries: ["no"]
 title: "Midsund, Atlantic Road and Trondheim 🇳🇴"
 summary: |
     Quite how big the staircase actually was got carefully kept from me beforehand. Afterwards we drive one of Europe's best known coastal roads - and finally stop in a city we had previously only ever driven past...

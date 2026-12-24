@@ -3,6 +3,7 @@ date: 2026-08-30T2:58:08-04:00
 description: "Zwei Wochen im Allgäu, 100.000 Kilometer auf dem Tacho, der Grünten im dritten Anlauf und der Start in die zweite Hälfte von Season 2 in Richtung Bologna"
 featured_image: "/images/blog/2026-08-allgaeu-gruenten-bologna/gruenten-gipfel.jpeg"
 tags: ["truck", "travel", "allgaeu", "gruenten", "dachstein", "bologna", "apennin", "italien", "season-2"]
+countries: ["de", "at", "it"]
 title: "Allgäu, Grünten und Bologna 🇩🇪🇦🇹🇮🇹 - die zweite Hälfte beginnt"
 summary: |
     Zwei Wochen Allgäu, ein Tacho, der die 100.000 Kilometer knackt, und ein Berg, der uns diesmal nicht mit Eis und Schnee begrüßt, sondern mit fast zu viel Sonne. Dann bekommen wir unser Zuhause vom Dachstein zurück, und die zweite Hälfte der Season startet in Richtung Bologna, wo uns im Apennin eine Eidechse und ziemlich schlechte Straßen erwarten...

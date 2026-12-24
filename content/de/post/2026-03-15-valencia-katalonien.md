@@ -2,7 +2,8 @@
 date: 2026-03-15T2:58:08-04:00
 description: "Zum dritten Mal Valencia - diesmal mitten in den Fallas, danach Nebel bei Barcelona und ein letzter Stopp an der Costa Brava"
 featured_image: "/images/blog/2026-03-valencia-katalonien/valencia-02.jpeg"
-tags: ["truck", "travel", "spanien", "valencia", "katalonien", "costa-brava"]
+tags: ["truck", "travel", "spanien", "valencia", "katalonien", "costa-brava", "season-1"]
+countries: ["es"]
 title: "Valencia und Katalonien 🇪🇸 - Fallas, Nebel und Abschied"
 summary: |
     In Valencia laufen wir wieder in ein Fest hinein, an dem wir gar nicht geplant hatten. Danach fahren wir bei bestem Wetter Richtung Barcelona - nur der eine Berg, auf dem wir landen, steckt komplett im Nebel...

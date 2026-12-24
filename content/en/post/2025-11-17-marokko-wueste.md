@@ -2,7 +2,8 @@
 date: 2025-11-17T2:58:08-04:00
 description: "Wheel change training at 170 kilos per wheel, dunes to the horizon, the Tajine mountain and the first decent Milky Way"
 featured_image: "/images/blog/2025-11-marokko-wueste/et-taous-02.jpeg"
-tags: ["truck", "travel", "morocco", "desert", "offroad", "photography"]
+tags: ["truck", "travel", "morocco", "desert", "offroad", "photography", "season-1"]
+countries: ["ma"]
 title: "Morocco 🇲🇦 - Sand, Training and the Milky Way"
 summary: |
     We calmly practise what we had already learned involuntarily, wake up among dunes looking at a mountain shaped like a tajine - and at night I finally get the Milky Way onto a photo the way it actually looks...

@@ -3,6 +3,7 @@ date: 2026-08-15T2:58:08-04:00
 description: "A sloping pitch in the Ore Mountains, a home office in Bayreuth and a reunion with Lou's sister in Mering"
 featured_image: "/images/blog/2026-08-erzgebirge-bayreuth-mering/mering-schwestern-01.jpeg"
 tags: ["truck", "travel", "ore-mountains", "kammweg", "bayreuth", "mering", "schwabmuenchen", "season-2"]
+countries: ["de"]
 title: "Ore Mountains, Bayreuth and Mering 🇩🇪 - crooked, full and home"
 summary: |
     A pitch in the Ore Mountains so crooked that even Mammothon gets vertigo, an evening in Franconia with very tasty food and a night in which our stomachs beg to differ. At the weekend we head to our old home, where Lou meets her sister...

@@ -2,7 +2,8 @@
 date: 2025-09-01T2:58:08-04:00
 description: "A visit to Amsterdam, a hike in De Biesbosch National Park, and new tires near Rotterdam"
 featured_image: "/images/blog/2025-09-amsterdam/Amsterdam_Central_Station.jpeg"
-tags: ["truck", "travel", "netherlands", "tech", "parts", "amsterdam", "city"]
+tags: ["truck", "travel", "netherlands", "tech", "parts", "amsterdam", "city", "season-1"]
+countries: ["nl"]
 title: "Amsterdam, De Biesbosch and New Tires"
 summary: |
   After all the beautiful, peaceful nature, it’s time for a contrast — off to the big city of Amsterdam.

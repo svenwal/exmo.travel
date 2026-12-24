@@ -3,6 +3,7 @@ date: 2026-10-12T2:58:08-04:00
 description: "Das antike Messene mit Stellplatz an der Stadtmauer, Theater, Stadion und fünf Sternen, dann der Mittelfinger des Peloponnes: enge Dörfer, die Wohntürme von Vatheia und ein Truck als Fotomotiv"
 featured_image: "/images/blog/2026-10-messene-vatheia/messene-stadion.jpeg"
 tags: ["truck", "travel", "griechenland", "peloponnes", "kalamata", "messene", "mani", "vatheia", "season-2"]
+countries: ["gr"]
 title: "Peloponnes 🇬🇷 - Messene und die Türme von Vatheia"
 summary: |
     Zwei Tage, zwei besondere Orte: Wir übernachten allein neben der antiken Stadtmauer von Messene und verbringen den Samstag zwischen Theater, Stadion und Säulenhallen. Dann geht es über enge Straßen auf den "Mittelfinger" des Peloponnes nach Vatheia, wo die Touristen nicht nur das Dorf, sondern auch das Mammothon fotografieren...

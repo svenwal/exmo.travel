@@ -2,7 +2,8 @@
 date: 2026-07-21T2:58:08-04:00
 description: "An unplanned detour back towards the Arctic Circle - to a remote cabin on Ala-Suolijärvi, where a new jetty is being built"
 featured_image: "/images/blog/2026-07-finnland-ala-suolijaervi/steg-04.jpeg"
-tags: ["truck", "travel", "finland", "lapland", "posio", "friends"]
+tags: ["truck", "travel", "finland", "lapland", "posio", "friends", "season-2"]
+countries: ["fi"]
 title: "Finland 🇫🇮 - a cabin in the middle of nowhere"
 summary: |
     We had actually wanted to visit a friend in Helsinki. He, however, was on holiday - at his cabin by a lake in the middle of Lapland. So we reprogramme the sat nav, drive a good way north once more, and Sven spends the rest of the day building a jetty...

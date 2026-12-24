@@ -2,7 +2,8 @@
 date: 2025-12-08T2:58:08-04:00
 description: "The group splits up, we head west to the Atlantic, film the room tour - and finally walk through the medina of Marrakesh after all"
 featured_image: "/images/blog/2025-12-atlantikkueste/aquermoud-02.jpeg"
-tags: ["truck", "travel", "morocco", "atlantic", "essaouira", "marrakesh"]
+tags: ["truck", "travel", "morocco", "atlantic", "essaouira", "marrakesh", "season-1"]
+countries: ["ma"]
 title: "Atlantic Coast 🇲🇦 - Separate Ways, Beach and the Medina"
 summary: |
     After 17 days together the group goes separate ways. We head for the coast, have the sea almost to ourselves, finally record the room tour - and eventually find a way into the medina of Marrakesh after all...
