@@ -2,7 +2,7 @@ name: Share new blog post on Mastodon
 
 on:
   schedule:
-    - cron: "0 10 * * *" # daily, 10:00 UTC (11:00/12:00 in Germany)
+    - cron: "8 10 * * *" # daily, 10:08 UTC (11:08/12:08 in Germany)
   workflow_dispatch:
     inputs:
       dry_run:
