@@ -35,3 +35,15 @@ Your browser does not support the audio element.
 </audio>
 
 Here is the link to the podcast: https://www.campingcaravanpodcast.de/2026/02/13/aus-versehen-offroad-2/
+
+## Episode 91 – South, North, South
+
+Sven is a guest again, this time straight from the expedition truck. Since “Accidentally Offroad (2)”, a lot of time has passed and an impressive distance has come together: from Portugal right across Europe up to the far north, and then south again all the way to Greece. Sven talks about special places and surprising encounters and shares a tip or two about interesting places to park overnight. Camping stories from north and south, with plenty of inspiration for your own next adventure.
+
+<audio controls>
+  <source src="https://www.campingcaravanpodcast.de/dl/CCP091.mp3" type="audio/mpeg">
+  <source src="https://www.campingcaravanpodcast.de/dl/CCP091.m4a" type="audio/mp4">
+Your browser does not support the audio element.
+</audio>
+
+Here is the link to the podcast: https://www.campingcaravanpodcast.de/2026/12/17/ccp091-sueden-norden-sueden/
