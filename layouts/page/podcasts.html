@@ -1,5 +1,5 @@
 {{/* One card per episode, in the style of the blog overview. The episodes come from "episodes" in
-     content/<lang>/podcasts/index.md, newest first. */}}
+     content/<lang>/podcasts/index.md, oldest first. */}}
 {{ define "header" }}{{ partial "page-header.html" . }}{{ end }}
 {{ define "main" }}
 <style>
@@ -16,7 +16,7 @@
 <article class="blog-overview pa3 pa4-ns nested-copy-line-height">
   <div class="podcast-intro">{{ .Content }}</div>
   <section class="podcast-list">
-    {{- range sort .Params.episodes "number" "desc" }}
+    {{- range sort .Params.episodes "number" "asc" }}
     <article class="post-card podcast-card">
       <time class="post-card-date" datetime="{{ .date }}">{{ time.AsTime .date | time.Format (default "January 2, 2006" site.Params.date_format) }}</time>
       <h2 class="post-card-title"><a href="{{ .url }}">{{ .title }}</a></h2>
