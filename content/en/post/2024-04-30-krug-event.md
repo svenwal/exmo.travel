@@ -2,7 +2,7 @@
 date: 2024-04-28T10:58:08-04:00
 description: "Off to the terrain with the trucks"
 featured_image: "/images/2024-04-krug-allrad.jpeg"
-tags: ["truck", "Offroad", "Krug"]
+tags: ["truck", "Offroad", "Krug", "season-0"]
 title: "Krug Offorad Event Biberach"
 ---
 

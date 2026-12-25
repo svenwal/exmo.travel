@@ -2,7 +2,7 @@
 date: 2025-06-10T2:58:08-04:00
 description: "Endlich haben wir das Mammothon bei uns"
 featured_image: "/images/truck/Front.jpeg"
-tags: ["truck"]
+tags: ["truck", "season-0"]
 title: "Unser Expeditionsmobil ist da!"
 summary: |
    Nach vielen Jahren des Träumens, Planens, Vergleichens und am Ende viel Papierkrieg haben wir dieses Wochenende endlich unser zukünftiges mbiles zu Hause zu uns nach Hause gebracht.

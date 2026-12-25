@@ -2,7 +2,7 @@
 date: 2024-11-26T2:58:08-04:00
 description: "Our second motorcycle has arrived"
 featured_image: "/images/motorcycles/raven-close-hd.jpeg"
-tags: ["bike", "motorcycle"]
+tags: ["bike", "motorcycle", "season-0"]
 title: "Hello Raven"
 ---
 Now that [we’ve passed our motorcycle license](/en/post/2024-10-27-license-a.md), we were able to take our time and choose a second motorcycle without any constraints like "must be big enough for Class A" and also take it for a test ride.

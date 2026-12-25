@@ -2,7 +2,7 @@
 date: 2025-06-01T2:58:08-04:00
 description: "Hello to our BMW"
 featured_image: "/images/motorcycles/herr-tur-tur-header.jpeg"
-tags: ["bike", "motorcycle"]
+tags: ["bike", "motorcycle", "season-0"]
 title: "The King is Dead, Long Live the King"
 summary: |
    We faced a tough decision: now that [our expedition vehicle](/vehicles/exmo) has been chosen (more on that very soon here!), a problem emerged: our Mammothon already has a large lift for motorcycles (which is great – because those are seriously expensive!) – but weight-wise, our two motorcycles plus the spare tire just won’t fit.

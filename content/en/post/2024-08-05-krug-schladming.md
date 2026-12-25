@@ -2,7 +2,7 @@
 date: 2024-08-05T01:58:08-04:00
 description: "Production visit at Krug in Schladming"
 featured_image: "/images/2024-08-krug-schladming/6x6-Ansicht.jpeg"
-tags: ["Truck", "Krug"]
+tags: ["Truck", "Krug", "season-0"]
 title: "Visiting Krug"
 ---
 

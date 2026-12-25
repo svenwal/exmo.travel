@@ -2,7 +2,7 @@
 date: 2025-03-04T2:58:08-04:00
 description: "Noch ein Führerschein, Verkauf und Kauf"
 featured_image: "/images/saskia-c-drivers-license.jpeg"
-tags: ["truck"]
+tags: ["truck", "season-0"]
 title: "Noch ein Führerschein, Verkauf und Kauf"
 summary: |
     In Rekordzeit hat nun auch Saskia Ihren Führerschein für die Klasse C (LKW) gerockt. Somit können wir nun beide auch die großen Brummer fahren.

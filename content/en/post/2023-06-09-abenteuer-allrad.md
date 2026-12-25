@@ -2,7 +2,7 @@
 date: 2023-06-09T01:58:08-04:00
 description: "A tour around the expo and the camp area"
 featured_image: "/images/2023-06-abenteuer-allrad/IMG_3788.jpeg"
-tags: ["Truck", "Abenteuer Allrad"]
+tags: ["Truck", "Abenteuer Allrad", "season-0"]
 title: "Abenteuer Allrad 2023"
 ---
 When it comes to expedition vehicles, the [Abenteuer Allrad](https://www.abenteuer-allrad.de/) in [Bad Kissingen](https://de.wikipedia.org/wiki/Bad_Kissingen) is undoubtedly a highlight every year.

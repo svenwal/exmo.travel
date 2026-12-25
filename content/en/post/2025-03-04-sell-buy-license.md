@@ -2,7 +2,7 @@
 date: 2025-03-04T2:58:08-04:00
 description: "Another driver's license, sale, and purchase"
 featured_image: "/images/saskia-c-drivers-license.jpeg"
-tags: ["truck"]
+tags: ["truck", "season-0"]
 title: "Another driver's license, sale, and purchase"
 summary: |
     In record time, Saskia has now also rocked her Class C (truck) driver's license! This means that we can both drive the big rigs now.  

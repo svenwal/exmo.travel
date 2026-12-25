@@ -1,61 +1,30 @@
 ---
-title: "Soziale Netzwerke"
-#description: "Where and how to follow us"
-featured_image: '/images/social-icons/social-header.jpg'
-
-#menu:
-#  main:
-#    weight: 1
+title: "Folgt uns"
+featured_image: "/images/social-icons/social-header.jpg"
+layout: "social"
+links:
+  - name: "Instagram"
+    icon: "instagram"
+    lang: "🇬🇧"
+    url: "https://www.instagram.com/exmo.travel/"
+  - name: "Facebook"
+    icon: "facebook"
+    lang: "🇩🇪"
+    url: "https://www.facebook.com/people/Exmotravel/61563591726442/"
+  - name: "Mastodon"
+    icon: "mastodon"
+    lang: "🇬🇧"
+    url: "https://mastodon.cloud/@exmotravel"
+  - name: "YouTube"
+    icon: "youtube"
+    lang: "🇬🇧"
+    url: "https://www.youtube.com/@exmo-travel"
+  - name: "Polarsteps"
+    icon: "polarsteps"
+    lang: "🇬🇧"
+    url: "https://www.polarsteps.com/exmotravel"
+  - name: "Blog (RSS)"
+    icon: "rss"
+    lang: "🇩🇪"
+    url: "/post/index.xml"
 ---
-
-<div>
-
-{{< figure
-  src="/images/social-icons/instagram.svg"
-  alt="Instagram logo"
-  height="100px"
-  caption="Instagram 🇬🇧"
-  link="https://www.instagram.com/exmo.travel/"
-  class="ma0 w-75 tc"
->}}
-
-{{< figure
-  src="/images/social-icons/facebook.svg"
-  alt="Facebook logo"
-  height="100px"
-  caption="Facebook 🇩🇪"
-  link="https://www.facebook.com/people/Exmotravel/61563591726442/"
-  class="ma0 w-75 tc"
->}}
-
-{{< figure
-  src="/images/social-icons/youtube.svg"
-  alt="Youtube logo"
-  height="100px"
-  caption="Youtube 🇬🇧"
-  link="https://www.youtube.com/@exmo-travel"
-  class="ma0 w-75 tc"
->}}
-
-
-{{< figure
-  src="/images/social-icons/polarsteps.svg"
-  alt="Polarsteps logo"
-  height="100px"
-  caption="Polarsteps 🇬🇧"
-  link="https://www.polarsteps.com/exmotravel"
-  class="ma0 w-75 tc"
->}}
-
-{{< figure
-  src="/images/social-icons/rss.svg"
-  alt="RSS logo"
-  height="100px"
-  caption="Blog (RSS) 🇩🇪"
-  link="/post/index.xml"
-  class="ma0 w-75 tc"
->}}
-
-</div>
-
-Folgt uns auf Eurem Lieblingsnetzwerk.

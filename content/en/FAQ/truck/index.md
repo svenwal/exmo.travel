@@ -1,5 +1,6 @@
 ---
 
+weight: 2
 title: "The Vehicle"
 featured_image: '/images/truck.jpeg'
 ---

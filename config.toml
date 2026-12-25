@@ -54,6 +54,7 @@ enableRobotsTXT = true
 [params.ananke.social.follow]
 networks = [
   "instagram",
+  "mastodon",
   "facebook",
   "polarsteps",
   "youtube",

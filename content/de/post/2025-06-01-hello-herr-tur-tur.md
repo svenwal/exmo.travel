@@ -2,7 +2,7 @@
 date: 2025-06-01T2:58:08-04:00
 description: "Hallo an unsere BMW"
 featured_image: "/images/motorcycles/herr-tur-tur-header.jpeg"
-tags: ["bike", "motorcycle"]
+tags: ["bike", "motorcycle", "season-0"]
 title: "Der König ist tot, lang lebe der König"
 summary: |
    Wir standen vor einer schweren Entscheidung: nachdem nun [unser Expeditionsmobil](/vehicles/exmo) ausgewählt ist (mehr dazu sehr bald hier!) ergab sich ein Problem: Unser Mammothon hat bereits eine große Hebebühne für Motorräder (was super ist - die Kosten nämlich echt viel Geld!) - aber vom Gewicht her passen unsere beiden Motorräder nicht zusammen mit dem Ersatzrad drauf. 

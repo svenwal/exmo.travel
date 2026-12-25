@@ -1,5 +1,6 @@
 ---
 
+weight: 9
 title: "Schedule"
 type: "page"
 featured_image: '/images/schedule.jpeg'

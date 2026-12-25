@@ -6,7 +6,7 @@
   <a class="season-all{{ if eq $current.RelPermalink ("post/" | relLangURL) }} is-current{{ end }}" href="{{ "post/" | relLangURL }}">{{ i18n "allPosts" }}</a>
   {{- end }}
   <div class="season-cards">
-    {{- range slice "season-1" "season-2" }}
+    {{- range slice "season-0" "season-1" "season-2" }}
     {{- with site.GetPage (printf "/tags/%s" .) }}
     <div class="season-card{{ if eq $current.RelPermalink .RelPermalink }} is-current{{ end }}">
       <a class="season-title" href="{{ .RelPermalink }}">{{ .Title }} &rarr;</a>

@@ -1,5 +1,6 @@
 ---
 
+weight: 2
 title: "Fahrzeug"
 featured_image: '/images/truck.jpeg'
 ---

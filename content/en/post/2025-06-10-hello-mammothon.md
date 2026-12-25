@@ -2,7 +2,7 @@
 date: 2025-06-10T2:58:08-04:00
 description: "Finally, Mammothon is with us"
 featured_image: "/images/truck/Front.jpeg"
-tags: ["truck"]
+tags: ["truck", "season-0"]
 title: "Our expedition vehicle has arrived!"
 summary: |
    After many years of dreaming, planning, comparing, and finally a lot of paperwork, we finally brought our future mobile home home this weekend.

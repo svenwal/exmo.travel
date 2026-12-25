@@ -1,5 +1,6 @@
 ---
 
+weight: 9
 title: "Zeitplan"
 type: "page"
 featured_image: '/images/schedule.jpeg'

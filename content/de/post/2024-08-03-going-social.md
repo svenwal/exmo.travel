@@ -2,7 +2,7 @@
 date: 2024-08-03T00:58:08-04:00
 description: "Hallo bei exmo.travel"
 featured_image: "/images/exmo.travel-logo.png"
-tags: ["Social"]
+tags: ["Social", "season-0"]
 title: "Neuer Name und es wird social"
 ---
 

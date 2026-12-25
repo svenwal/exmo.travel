@@ -2,7 +2,7 @@
 date: 2024-08-05T01:58:08-04:00
 description: "Produktionsbesuch bei Krug in Schladming"
 featured_image: "/images/2024-08-krug-schladming/6x6-Ansicht.jpeg"
-tags: ["Truck", "Krug"]
+tags: ["Truck", "Krug", "season-0"]
 title: "Zu Besuch bei Krug"
 ---
 Aktuell sind wir in Österreich - genauer in der Steiermark - im Urlaub. Neben den vielen schönen Wanderungen und Ausflügen, die wir hier machen, haben wir mittels des [Sölkpasses](https://de.wikipedia.org/wiki/S%C3%B6lkpass) auch eine kurze Anreise nach [Schladming](https://de.wikipedia.org/wiki/Schladming) - dem Sitz von [Krug Expeditionsmobile](https://www.krugxp.com).

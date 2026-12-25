@@ -2,7 +2,7 @@
 date: 2023-06-09T01:58:08-04:00
 description: "Ein Rundgang über die Messe und die Camp Area"
 featured_image: "/images/2023-06-abenteuer-allrad/IMG_3788.jpeg"
-tags: ["Truck", "Abenteuer Allrad"]
+tags: ["Truck", "Abenteuer Allrad", "season-0"]
 title: "Abenteuer Allrad 2023"
 ---
 Wenn es um Expeditionsmobile geht, dann ist die [Abenteuer Allrad](https://www.abenteuer-allrad.de/) in [Bad Kissingen](https://de.wikipedia.org/wiki/Bad_Kissingen) sicherlich jedes Jahr ein Highlight.

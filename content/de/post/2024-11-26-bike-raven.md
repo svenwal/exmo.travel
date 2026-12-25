@@ -2,7 +2,7 @@
 date: 2024-11-26T2:58:08-04:00
 description: "Unser zweites Motorrad ist da"
 featured_image: "/images/motorcycles/raven-close-hd.jpeg"
-tags: ["bike", "motorcycle"]
+tags: ["bike", "motorcycle", "season-0"]
 title: "Hallo Raven"
 ---
 Nachdem [unser Führerschein nun geschafft ist](/post/2024-10-27-license-a.md), konnten wir in Ruhe und ohne Zwänge wie "muss groß genug sein für Klasse A" das zweite Motorrad aussuchen und dann auch zur Probe fahren.
