@@ -2,6 +2,7 @@
 title: "Route"
 description: "Where are we, where do we want to go?"
 featured_image: '/images/world.jpeg'
+type: page
 menu:
   main:
     weight: 3
