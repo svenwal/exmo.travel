@@ -1,0 +1,37 @@
+{{/* One card per episode, in the style of the blog overview. The episodes come from "episodes" in
+     content/<lang>/podcasts/index.md, newest first. */}}
+{{ define "header" }}{{ partial "page-header.html" . }}{{ end }}
+{{ define "main" }}
+<style>
+  .podcast-intro { text-align: center; padding: 0 1rem; }
+  .podcast-list { max-width: 48rem; margin: 2rem auto; }
+  .podcast-card { margin-bottom: 1.5rem; }
+  .podcast-card .post-card-title { display: block; height: auto; overflow: visible; }
+  .podcast-player { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+  .podcast-player img { width: 6rem; height: 6rem; flex: none; border-radius: .35rem; }
+  .podcast-player audio { flex: 1; min-width: 0; }
+  .podcast-card p { margin: 0 0 1rem; font-size: .95rem; line-height: 1.6; }
+</style>
+{{- $page := . }}
+<article class="blog-overview pa3 pa4-ns nested-copy-line-height">
+  <div class="podcast-intro">{{ .Content }}</div>
+  <section class="podcast-list">
+    {{- range sort .Params.episodes "number" "desc" }}
+    <article class="post-card podcast-card">
+      <time class="post-card-date" datetime="{{ .date }}">{{ time.AsTime .date | time.Format (default "January 2, 2006" site.Params.date_format) }}</time>
+      <h2 class="post-card-title"><a href="{{ .url }}">{{ .title }}</a></h2>
+      <div class="podcast-player">
+        <a href="{{ .url }}" tabindex="-1"><img src="{{ relURL "images/podcasts/camping-caravan-podcast.jpg" }}" alt="Camping Caravan Podcast" loading="lazy"></a>
+        <audio controls preload="none">
+          {{- range .audio }}
+          <source src="{{ .src }}" type="{{ .type }}">
+          {{- end }}
+        </audio>
+      </div>
+      <p>{{ .text }}</p>
+      <a class="post-card-more" href="{{ .url }}">{{ $page.Params.listen_label }}</a>
+    </article>
+    {{- end }}
+  </section>
+</article>
+{{ end }}
