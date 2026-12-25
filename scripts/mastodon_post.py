@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Share the oldest not-yet-shared English blog post on Mastodon (one per run).
+"""Share the oldest not-yet-shared English blog post on Mastodon (at most one per day).
 
-Run daily from CI. A post is eligible when
+Run from CI several times a day, because GitHub delays or drops scheduled runs.
+Nothing is posted if a blog post was already shared today (UTC). A post is eligible when
   * its file name date is >= FIRST_ELIGIBLE (older posts are never shared),
   * it is live on the site (HTTP 200), and
   * its URL does not yet appear in the account's recent public statuses.
@@ -87,10 +88,15 @@ def live(url):
         return False
 
 
-def already_shared(url):
+def recent_statuses():
     acc = json.load(http(f"{INSTANCE}/api/v1/accounts/lookup?acct={ACCT}"))
     sts = json.load(http(f"{INSTANCE}/api/v1/accounts/{acc['id']}/statuses?limit=40&exclude_replies=true"))
-    return any(url in s["content"] for s in sts)
+    return sts
+
+
+def shared_today(statuses):
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+    return any(s["created_at"].startswith(today) and f"{SITE}/en/post/" in s["content"] for s in statuses)
 
 
 def multipart(fields, fname, fdata, ctype):
@@ -125,13 +131,18 @@ def main():
     token = os.environ.get("MASTODON_TOKEN")
     if not dry and not token:
         sys.exit("MASTODON_TOKEN missing")
+    statuses = recent_statuses()
+    if shared_today(statuses):
+        print("a post was already shared today - stopping")
+        if not dry:
+            return
     files = sorted(glob.glob(os.path.join(ROOT, "content/en/post/*.md")))
     for f in files:
         name = os.path.basename(f)[:-3]
         if name[:10] < FIRST_ELIGIBLE:
             continue
         name, url, status, images = build(f)
-        if already_shared(url):
+        if any(url in s["content"] for s in statuses):
             print("already shared:", name)
             continue
         if not live(url):

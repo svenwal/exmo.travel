@@ -2,7 +2,10 @@ name: Share new blog post on Mastodon
 
 on:
   schedule:
-    - cron: "8 10 * * *" # daily, 10:08 UTC (11:08/12:08 in Germany)
+    # Several slots because GitHub delays or drops runs; the script posts at most once a day.
+    - cron: "8 10 * * *" # 10:08 UTC (11:08/12:08 in Germany)
+    - cron: "8 12 * * *"
+    - cron: "8 14 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -18,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Share the oldest unshared post
+      - name: Share the oldest unshared post (once a day)
         env:
           MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
         run: |
